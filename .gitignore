@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Secrets
+*.key
+*.pem
+secrets.json
+
+# Large/raw data and model files
+/data/raw/
+/data/processed/
+/data/downloads/
+*.parquet
+*.arrow
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+/model/
+/models/
+/checkpoints/
+
+# Notebook and editor artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit secrets
+.streamlit/secrets.toml
