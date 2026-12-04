@@ -1,0 +1,21 @@
+﻿source_id,split,intent,utt
+212,train,iot_hue_lighton,ışık başlasın
+269,train,iot_hue_lighton,olly çok karanlık elimi bile göremiyorum
+1889,train,iot_hue_lighton,disko ışıklarını aç
+5095,train,iot_hue_lighton,köşe ışığını aç
+5470,train,iot_hue_lighton,alexa lütfen ışıkları aç
+3168,train,iot_hue_lightoff,banyomun ışıklarını kapatabilir misin lütfen
+3523,train,iot_hue_lightoff,lütfen veranda ışıklarımı kapat
+4794,train,iot_hue_lightoff,yatak odamdaki ışıkları kapat lütfen
+4795,train,iot_hue_lightoff,yatak odamın ışıklarını kapatabilir misin
+5519,train,iot_hue_lightoff,oda ışığını kapat
+1074,train,iot_hue_lightdim,lütfen tepe lambaları kıs
+2804,train,iot_hue_lightdim,ışıkların parlaklığını düşür
+3173,train,iot_hue_lightdim,bu ışıklar çok parlak lütfen onları alçalt
+4643,train,iot_hue_lightdim,odanın daha az parlak olmasını istiyorum
+5164,train,iot_hue_lightdim,odayı biraz karart
+2130,train,iot_hue_lightup,biraz daha parlak teşekkürler
+3871,train,iot_hue_lightup,ışığı biraz arttır lütfen
+4286,train,iot_hue_lightup,ışıkları aydınlat
+5804,train,iot_hue_lightup,ışık ekle
+6053,train,iot_hue_lightup,burada görmek zor ışığın parlaklığını arttır

@@ -1,2 +1,4 @@
-# CP1 scaffold only. Install/runtime compatibility will be validated at CP2/CP3.
-# Exact versions to be pinned in the completed, tested implementation.
+# CP2 data pipeline (tested with Python 3.13.15)
+pyarrow==20.0.0
+matplotlib==3.10.1
+pytest==9.1.1

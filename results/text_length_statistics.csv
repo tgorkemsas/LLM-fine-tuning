@@ -1,0 +1,13 @@
+﻿split,intent,count,character_min,character_max,character_mean,character_median,word_min,word_max,word_mean,word_median
+train,iot_hue_lighton,17,8,43,22.0,21,1,8,3.5882,3
+train,iot_hue_lightoff,116,5,97,28.0086,26.0,1,12,4.0172,4.0
+train,iot_hue_lightdim,60,6,50,24.95,22.5,1,7,3.75,3.0
+train,iot_hue_lightup,72,8,53,27.75,26.0,2,8,4.0417,4.0
+validation,iot_hue_lighton,4,15,56,29.25,23.0,2,9,4.75,4.0
+validation,iot_hue_lightoff,11,11,47,28.9091,27,2,7,4.0909,4
+validation,iot_hue_lightdim,14,10,36,24.6429,26.0,2,5,4.0,4.0
+validation,iot_hue_lightup,11,7,47,28.9091,27,2,7,4.0909,4
+test,iot_hue_lighton,3,17,27,23.6667,27,3,4,3.3333,3
+test,iot_hue_lightoff,29,16,48,26.3448,26,2,7,3.7241,3
+test,iot_hue_lightdim,14,15,42,26.0714,24.5,3,6,4.0714,4.0
+test,iot_hue_lightup,24,12,59,29.25,27.5,2,7,4.2083,4.0

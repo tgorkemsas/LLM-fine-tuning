@@ -1,0 +1,528 @@
+{
+  "dataset_source": {
+    "dataset": "AmazonScience/massive",
+    "config": "all_1.1",
+    "locale_filter": "tr-TR",
+    "license": "CC BY 4.0",
+    "revision": "bdbbb020e3ac75ee686f5187495995efb8d5a3b4",
+    "revision_url": "https://huggingface.co/datasets/AmazonScience/massive/tree/bdbbb020e3ac75ee686f5187495995efb8d5a3b4/all_1.1",
+    "parquet_paths": {
+      "train": "all_1.1/massive-train.parquet",
+      "validation": "all_1.1/massive-validation.parquet",
+      "test": "all_1.1/massive-test.parquet"
+    },
+    "parquet_sha256": {
+      "train": "e57e656702b722d8880118c491e298c4b09f08d1d70c559f98a3b38933047c02",
+      "validation": "e6dd096bc1be7837376887e0a714392b5274ebd90890500eda8d1afca6adf75d",
+      "test": "4b0d0b70ba4103007aeb3c6b2218f691cbc9be38280ed0872d29facc189137d6"
+    },
+    "parquet_schema": {
+      "train": {
+        "required_field_types": {
+          "id": "string",
+          "locale": "string",
+          "intent": "int64",
+          "utt": "string"
+        },
+        "intent_classlabel_count": 60,
+        "target_intent_class_ids": {
+          "iot_hue_lighton": 41,
+          "iot_hue_lightoff": 40,
+          "iot_hue_lightdim": 31,
+          "iot_hue_lightup": 18
+        }
+      },
+      "validation": {
+        "required_field_types": {
+          "id": "string",
+          "locale": "string",
+          "intent": "int64",
+          "utt": "string"
+        },
+        "intent_classlabel_count": 60,
+        "target_intent_class_ids": {
+          "iot_hue_lighton": 41,
+          "iot_hue_lightoff": 40,
+          "iot_hue_lightdim": 31,
+          "iot_hue_lightup": 18
+        }
+      },
+      "test": {
+        "required_field_types": {
+          "id": "string",
+          "locale": "string",
+          "intent": "int64",
+          "utt": "string"
+        },
+        "intent_classlabel_count": 60,
+        "target_intent_class_ids": {
+          "iot_hue_lighton": 41,
+          "iot_hue_lightoff": 40,
+          "iot_hue_lightdim": 31,
+          "iot_hue_lightup": 18
+        }
+      }
+    },
+    "source_parquet_row_counts_all_locales": {
+      "train": 598728,
+      "validation": 105716,
+      "test": 154648
+    },
+    "source_row_counts_turkish": {
+      "train": 11514,
+      "validation": 2033,
+      "test": 2974
+    }
+  },
+  "original_row_counts": {
+    "all_locales_in_source_parquet": {
+      "train": 598728,
+      "validation": 105716,
+      "test": 154648
+    },
+    "turkish_locale": {
+      "train": 11514,
+      "validation": 2033,
+      "test": 2974
+    }
+  },
+  "target_intents": [
+    "iot_hue_lighton",
+    "iot_hue_lightoff",
+    "iot_hue_lightdim",
+    "iot_hue_lightup"
+  ],
+  "target_intent_rows_before_cleaning": {
+    "train": {
+      "iot_hue_lighton": 22,
+      "iot_hue_lightoff": 153,
+      "iot_hue_lightdim": 76,
+      "iot_hue_lightup": 76
+    },
+    "validation": {
+      "iot_hue_lighton": 5,
+      "iot_hue_lightoff": 17,
+      "iot_hue_lightdim": 17,
+      "iot_hue_lightup": 12
+    },
+    "test": {
+      "iot_hue_lighton": 3,
+      "iot_hue_lightoff": 43,
+      "iot_hue_lightdim": 21,
+      "iot_hue_lightup": 27
+    }
+  },
+  "final_record_counts": {
+    "train": 265,
+    "validation": 40,
+    "test": 70
+  },
+  "final_total_records": 375,
+  "class_counts_and_percentages": [
+    {
+      "split": "train",
+      "intent": "iot_hue_lighton",
+      "count": 17,
+      "percentage": 6.4151
+    },
+    {
+      "split": "train",
+      "intent": "iot_hue_lightoff",
+      "count": 116,
+      "percentage": 43.7736
+    },
+    {
+      "split": "train",
+      "intent": "iot_hue_lightdim",
+      "count": 60,
+      "percentage": 22.6415
+    },
+    {
+      "split": "train",
+      "intent": "iot_hue_lightup",
+      "count": 72,
+      "percentage": 27.1698
+    },
+    {
+      "split": "validation",
+      "intent": "iot_hue_lighton",
+      "count": 4,
+      "percentage": 10.0
+    },
+    {
+      "split": "validation",
+      "intent": "iot_hue_lightoff",
+      "count": 11,
+      "percentage": 27.5
+    },
+    {
+      "split": "validation",
+      "intent": "iot_hue_lightdim",
+      "count": 14,
+      "percentage": 35.0
+    },
+    {
+      "split": "validation",
+      "intent": "iot_hue_lightup",
+      "count": 11,
+      "percentage": 27.5
+    },
+    {
+      "split": "test",
+      "intent": "iot_hue_lighton",
+      "count": 3,
+      "percentage": 4.2857
+    },
+    {
+      "split": "test",
+      "intent": "iot_hue_lightoff",
+      "count": 29,
+      "percentage": 41.4286
+    },
+    {
+      "split": "test",
+      "intent": "iot_hue_lightdim",
+      "count": 14,
+      "percentage": 20.0
+    },
+    {
+      "split": "test",
+      "intent": "iot_hue_lightup",
+      "count": 24,
+      "percentage": 34.2857
+    }
+  ],
+  "cleaning": {
+    "train": {
+      "source_turkish_rows": 11514,
+      "missing_label_removed": 0,
+      "out_of_scope_intent_removed": 11187,
+      "target_intent_rows": 327,
+      "missing_utterance_removed": 0,
+      "empty_utterance_removed": 0,
+      "normalization_changed": 0,
+      "usable_target_rows_before_deduplication": 327,
+      "conflicting_label_records_removed": 23,
+      "same_split_duplicate_records_removed": 39,
+      "cross_split_duplicate_records_removed": 0,
+      "final_records": 265
+    },
+    "validation": {
+      "source_turkish_rows": 2033,
+      "missing_label_removed": 0,
+      "out_of_scope_intent_removed": 1982,
+      "target_intent_rows": 51,
+      "missing_utterance_removed": 0,
+      "empty_utterance_removed": 0,
+      "normalization_changed": 0,
+      "usable_target_rows_before_deduplication": 51,
+      "conflicting_label_records_removed": 1,
+      "cross_split_duplicate_records_removed": 10,
+      "same_split_duplicate_records_removed": 0,
+      "final_records": 40
+    },
+    "test": {
+      "source_turkish_rows": 2974,
+      "missing_label_removed": 0,
+      "out_of_scope_intent_removed": 2880,
+      "target_intent_rows": 94,
+      "missing_utterance_removed": 0,
+      "empty_utterance_removed": 0,
+      "normalization_changed": 0,
+      "usable_target_rows_before_deduplication": 94,
+      "conflicting_label_records_removed": 5,
+      "cross_split_duplicate_records_removed": 19,
+      "same_split_duplicate_records_removed": 0,
+      "final_records": 70
+    }
+  },
+  "duplicates_and_conflicts": {
+    "normalized_duplicate_groups_before_resolution": 42,
+    "duplicate_records_beyond_first_before_resolution": 92,
+    "same_split_duplicate_occurrences_detected": 65,
+    "cross_split_duplicate_groups_detected": 26,
+    "conflicting_label_groups": 5,
+    "conflicting_label_records_removed": 29,
+    "same_split_duplicate_records_removed": 39,
+    "cross_split_duplicate_records_removed": 29,
+    "total_records_removed_for_conflicts_or_duplicates": 97
+  },
+  "normalization": {
+    "method": "Unicode NFC; trim ends and collapse Unicode whitespace; preserve casing and punctuation",
+    "lowercasing": false,
+    "examples": [
+      {
+        "split": "train",
+        "before": "yatma vakti",
+        "after": "yatma vakti",
+        "changed": false
+      },
+      {
+        "split": "train",
+        "before": "uyku zamanı olly",
+        "after": "uyku zamanı olly",
+        "changed": false
+      },
+      {
+        "split": "train",
+        "before": "banyodaki ışığı kapat",
+        "after": "banyodaki ışığı kapat",
+        "changed": false
+      },
+      {
+        "split": "train",
+        "before": "olly holdeki ışığı kıs",
+        "after": "olly holdeki ışığı kıs",
+        "changed": false
+      },
+      {
+        "split": "train",
+        "before": "yatak odasındaki ışıkları kapat",
+        "after": "yatak odasındaki ışıkları kapat",
+        "changed": false
+      }
+    ]
+  },
+  "text_length_statistics": {
+    "train": {
+      "all_classes": {
+        "character_length": {
+          "min": 5,
+          "max": 97,
+          "mean": 26.8604,
+          "median": 25
+        },
+        "word_length": {
+          "min": 1,
+          "max": 12,
+          "mean": 3.9358,
+          "median": 4
+        }
+      },
+      "by_class": {
+        "iot_hue_lighton": {
+          "count": 17,
+          "character_length": {
+            "min": 8,
+            "max": 43,
+            "mean": 22.0,
+            "median": 21
+          },
+          "word_length": {
+            "min": 1,
+            "max": 8,
+            "mean": 3.5882,
+            "median": 3
+          }
+        },
+        "iot_hue_lightoff": {
+          "count": 116,
+          "character_length": {
+            "min": 5,
+            "max": 97,
+            "mean": 28.0086,
+            "median": 26.0
+          },
+          "word_length": {
+            "min": 1,
+            "max": 12,
+            "mean": 4.0172,
+            "median": 4.0
+          }
+        },
+        "iot_hue_lightdim": {
+          "count": 60,
+          "character_length": {
+            "min": 6,
+            "max": 50,
+            "mean": 24.95,
+            "median": 22.5
+          },
+          "word_length": {
+            "min": 1,
+            "max": 7,
+            "mean": 3.75,
+            "median": 3.0
+          }
+        },
+        "iot_hue_lightup": {
+          "count": 72,
+          "character_length": {
+            "min": 8,
+            "max": 53,
+            "mean": 27.75,
+            "median": 26.0
+          },
+          "word_length": {
+            "min": 2,
+            "max": 8,
+            "mean": 4.0417,
+            "median": 4.0
+          }
+        }
+      }
+    },
+    "validation": {
+      "all_classes": {
+        "character_length": {
+          "min": 7,
+          "max": 56,
+          "mean": 27.45,
+          "median": 26.0
+        },
+        "word_length": {
+          "min": 2,
+          "max": 9,
+          "mean": 4.125,
+          "median": 4.0
+        }
+      },
+      "by_class": {
+        "iot_hue_lighton": {
+          "count": 4,
+          "character_length": {
+            "min": 15,
+            "max": 56,
+            "mean": 29.25,
+            "median": 23.0
+          },
+          "word_length": {
+            "min": 2,
+            "max": 9,
+            "mean": 4.75,
+            "median": 4.0
+          }
+        },
+        "iot_hue_lightoff": {
+          "count": 11,
+          "character_length": {
+            "min": 11,
+            "max": 47,
+            "mean": 28.9091,
+            "median": 27
+          },
+          "word_length": {
+            "min": 2,
+            "max": 7,
+            "mean": 4.0909,
+            "median": 4
+          }
+        },
+        "iot_hue_lightdim": {
+          "count": 14,
+          "character_length": {
+            "min": 10,
+            "max": 36,
+            "mean": 24.6429,
+            "median": 26.0
+          },
+          "word_length": {
+            "min": 2,
+            "max": 5,
+            "mean": 4.0,
+            "median": 4.0
+          }
+        },
+        "iot_hue_lightup": {
+          "count": 11,
+          "character_length": {
+            "min": 7,
+            "max": 47,
+            "mean": 28.9091,
+            "median": 27
+          },
+          "word_length": {
+            "min": 2,
+            "max": 7,
+            "mean": 4.0909,
+            "median": 4
+          }
+        }
+      }
+    },
+    "test": {
+      "all_classes": {
+        "character_length": {
+          "min": 12,
+          "max": 59,
+          "mean": 27.1714,
+          "median": 26.0
+        },
+        "word_length": {
+          "min": 2,
+          "max": 7,
+          "mean": 3.9429,
+          "median": 4.0
+        }
+      },
+      "by_class": {
+        "iot_hue_lighton": {
+          "count": 3,
+          "character_length": {
+            "min": 17,
+            "max": 27,
+            "mean": 23.6667,
+            "median": 27
+          },
+          "word_length": {
+            "min": 3,
+            "max": 4,
+            "mean": 3.3333,
+            "median": 3
+          }
+        },
+        "iot_hue_lightoff": {
+          "count": 29,
+          "character_length": {
+            "min": 16,
+            "max": 48,
+            "mean": 26.3448,
+            "median": 26
+          },
+          "word_length": {
+            "min": 2,
+            "max": 7,
+            "mean": 3.7241,
+            "median": 3
+          }
+        },
+        "iot_hue_lightdim": {
+          "count": 14,
+          "character_length": {
+            "min": 15,
+            "max": 42,
+            "mean": 26.0714,
+            "median": 24.5
+          },
+          "word_length": {
+            "min": 3,
+            "max": 6,
+            "mean": 4.0714,
+            "median": 4.0
+          }
+        },
+        "iot_hue_lightup": {
+          "count": 24,
+          "character_length": {
+            "min": 12,
+            "max": 59,
+            "mean": 29.25,
+            "median": 27.5
+          },
+          "word_length": {
+            "min": 2,
+            "max": 7,
+            "mean": 4.2083,
+            "median": 4.0
+          }
+        }
+      }
+    }
+  },
+  "split_leakage": {},
+  "missing_target_classes": [],
+  "low_representation_threshold_examples": 30,
+  "low_representation_classes": {
+    "iot_hue_lighton": 24
+  }
+}

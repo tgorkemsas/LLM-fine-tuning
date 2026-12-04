@@ -1,0 +1,13 @@
+﻿split,intent,count,percentage
+train,iot_hue_lighton,17,6.4151
+train,iot_hue_lightoff,116,43.7736
+train,iot_hue_lightdim,60,22.6415
+train,iot_hue_lightup,72,27.1698
+validation,iot_hue_lighton,4,10.0
+validation,iot_hue_lightoff,11,27.5
+validation,iot_hue_lightdim,14,35.0
+validation,iot_hue_lightup,11,27.5
+test,iot_hue_lighton,3,4.2857
+test,iot_hue_lightoff,29,41.4286
+test,iot_hue_lightdim,14,20.0
+test,iot_hue_lightup,24,34.2857
