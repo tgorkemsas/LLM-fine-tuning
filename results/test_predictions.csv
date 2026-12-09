@@ -1,0 +1,71 @@
+﻿source_id,split,intent,predicted_intent,confidence,correct,utt
+14,test,iot_hue_lighton,iot_hue_lighton,0.6793081164360046,True,ve karanlık çöktü
+19,test,iot_hue_lightoff,iot_hue_lightoff,0.9567777514457703,True,olly yatak odasındaki ışıkları kapat
+80,test,iot_hue_lightup,iot_hue_lightup,0.9816843867301941,True,ışıkların parlaklığını daha yüksek ayarla
+286,test,iot_hue_lighton,iot_hue_lightup,0.9819390177726746,False,mutfaktaki ışıkları yükselt
+468,test,iot_hue_lightdim,iot_hue_lightup,0.9269264936447144,False,ışıkları loşa çevir
+651,test,iot_hue_lightoff,iot_hue_lightoff,0.9848678708076477,True,oda ışıklarını kapat
+665,test,iot_hue_lightdim,iot_hue_lightup,0.879791259765625,False,ışıkları kısar mısın
+702,test,iot_hue_lightdim,iot_hue_lightdim,0.9573683738708496,True,ışıkları azalt lütfen
+964,test,iot_hue_lightdim,iot_hue_lightdim,0.7812281250953674,True,daha loş ışıklar istiyorum
+997,test,iot_hue_lightoff,iot_hue_lightoff,0.984534740447998,True,oturma odasının ışığını kapat
+1071,test,iot_hue_lightup,iot_hue_lightup,0.9818799495697021,True,koridor daki ışıkları daha da aydınlat
+1072,test,iot_hue_lightup,iot_hue_lightup,0.90386962890625,True,lütfen ekran parlaklığını sonuna kadar aç
+1090,test,iot_hue_lightup,iot_hue_lightup,0.9831315279006958,True,odadaki parlaklığı artırabilir misin
+1360,test,iot_hue_lightup,iot_hue_lightup,0.9594992995262146,True,lütfen ışıkları yükselt bunda rahat değilim
+1377,test,iot_hue_lightoff,iot_hue_lightoff,0.9821805953979492,True,lütfen oğlumun odasının ışığını kapat
+1554,test,iot_hue_lightoff,iot_hue_lightoff,0.9809523224830627,True,lambaları söndür
+1750,test,iot_hue_lightoff,iot_hue_lightoff,0.9804010987281799,True,bütün ışıkları söndür
+1784,test,iot_hue_lightoff,iot_hue_lightoff,0.9841923713684082,True,yemek salonunu kapat
+1786,test,iot_hue_lightoff,iot_hue_lightoff,0.9840705394744873,True,ebeveyn yatak odasını kapat
+1993,test,iot_hue_lightup,iot_hue_lightup,0.8923910856246948,True,ışıkları açabilir misin
+2075,test,iot_hue_lightup,iot_hue_lightup,0.9810267686843872,True,daha fazla ışık istiyorum
+2082,test,iot_hue_lightup,iot_hue_lightup,0.9850611090660095,True,ışığı arttır
+2128,test,iot_hue_lightdim,iot_hue_lightdim,0.7712103724479675,True,ışık loş olmalı
+2160,test,iot_hue_lightoff,iot_hue_lighton,0.5928379893302917,False,şimdi uyuyacağım
+2230,test,iot_hue_lightoff,iot_hue_lightoff,0.9819368720054626,True,mutfak ışığını söndür
+2234,test,iot_hue_lightup,iot_hue_lighton,0.7608411312103271,False,göremiyorum ışıkları aç
+2263,test,iot_hue_lightdim,iot_hue_lightup,0.9636425971984863,False,bana mat renk göster
+2264,test,iot_hue_lightup,iot_hue_lighton,0.3646908104419708,False,çalışma odası için açık renk
+2311,test,iot_hue_lightdim,iot_hue_lightdim,0.9476339221000671,True,alexa ışıkları yediye indir
+2403,test,iot_hue_lightup,iot_hue_lightup,0.9690984487533569,True,bana daha fazla ışık ver
+2441,test,iot_hue_lightoff,iot_hue_lightoff,0.9773946404457092,True,kilerdeki ışığı kapat
+2578,test,iot_hue_lightoff,iot_hue_lightoff,0.970180094242096,True,veranda ışığını kapat
+2591,test,iot_hue_lightup,iot_hue_lightup,0.9857535362243652,True,parlaklığı artır
+2775,test,iot_hue_lightoff,iot_hue_lightoff,0.4708811938762665,True,ışıkları kullanmayı bırak
+3008,test,iot_hue_lightup,iot_hue_lightup,0.9776392579078674,True,ışıkları benim için arttırır mısın lütfen
+3011,test,iot_hue_lightup,iot_hue_lightup,0.973446249961853,True,benim için ışığı geri al
+3098,test,iot_hue_lightoff,iot_hue_lightoff,0.9129893183708191,True,ışıkları kapalı yap
+3167,test,iot_hue_lightoff,iot_hue_lightoff,0.9819273352622986,True,yatak odamın ışığını söndür
+3222,test,iot_hue_lightdim,iot_hue_lightdim,0.6739180088043213,True,daha düşük ışık istiyorum
+3378,test,iot_hue_lightoff,iot_hue_lightdim,0.413637638092041,False,mutfakta ışık olmasın
+3386,test,iot_hue_lightoff,iot_hue_lightdim,0.9549828767776489,False,ışıkları orta seviyeye indir
+3522,test,iot_hue_lighton,iot_hue_lighton,0.9154935479164124,True,lütfen balkon ışıklarımı aç
+3570,test,iot_hue_lightoff,iot_hue_lightoff,0.9830455780029297,True,bahçe avlusundaki ışıkları kapat
+3595,test,iot_hue_lightup,iot_hue_lightup,0.9752506613731384,True,daha aydınlık
+3762,test,iot_hue_lightup,iot_hue_lightup,0.9845730662345886,True,ışıkları artır
+3785,test,iot_hue_lightoff,iot_hue_lightoff,0.983853816986084,True,banyo ışığını kapat lütfen
+3883,test,iot_hue_lightup,iot_hue_lightup,0.9846020936965942,True,ışıkların parlaklığını arttır
+3993,test,iot_hue_lightoff,iot_hue_lightoff,0.9830838441848755,True,ışıkları kapatabilir misin
+4088,test,iot_hue_lightoff,iot_hue_lightoff,0.9850615859031677,True,tepe ışığını kapat
+4283,test,iot_hue_lightup,iot_hue_lightup,0.9854387044906616,True,bu odadaki parlaklığı artır
+4347,test,iot_hue_lightoff,iot_hue_lightoff,0.8657954335212708,True,çalışan ışıkları durdur
+4896,test,iot_hue_lightdim,iot_hue_lightdim,0.9536494016647339,True,tepe lambalarını azalt
+5014,test,iot_hue_lightup,iot_hue_lightup,0.9831790924072266,True,odayı daha parlak yapabilir misin
+5047,test,iot_hue_lightdim,iot_hue_lightoff,0.658028244972229,False,alexa evdeki ışıkları kapat lütfen
+5156,test,iot_hue_lightoff,iot_hue_lightoff,0.9838438630104065,True,oturma odasındaki ışığı kapat
+5157,test,iot_hue_lightoff,iot_hue_lightoff,0.9497148394584656,True,olly oturma odasındaki ışıkları kapat
+5165,test,iot_hue_lightdim,iot_hue_lightdim,0.9574064612388611,True,ışığın yoğunluğunu azalt
+5201,test,iot_hue_lightdim,iot_hue_lightdim,0.9582114219665527,True,ışıkları daha düşük seviyede aydınlığa kıs
+5243,test,iot_hue_lightoff,iot_hue_lightoff,0.9750773310661316,True,siri lütfen banyodaki ışıkları kapat
+5349,test,iot_hue_lightdim,iot_hue_lightdim,0.7851060628890991,True,olly bana biraz loş ışık ver
+5501,test,iot_hue_lightup,iot_hue_lighton,0.9183653593063354,False,lütfen bütün ışıkları aç
+5573,test,iot_hue_lightup,iot_hue_lightup,0.9641563892364502,True,lütfen mutfaktaki aydınlığa uygun şekilde parlaklığı ayarla
+5574,test,iot_hue_lightup,iot_hue_lightup,0.9533556699752808,True,oturma odasındaki ışıkları aydınlat
+5727,test,iot_hue_lightup,iot_hue_lightup,0.9845126271247864,True,koridor ışık parlaklığını artır
+5988,test,iot_hue_lightdim,iot_hue_lightup,0.9799367189407349,False,ışıkları daha düşük ayarlara ayarla lütfen
+6041,test,iot_hue_lightoff,iot_hue_lightoff,0.9693635106086731,True,hey olly lütfen ışığı kapat
+6055,test,iot_hue_lightoff,iot_hue_lightoff,0.6276204586029053,True,garajdaki ışığı açık mı bıraktım
+6073,test,iot_hue_lightoff,iot_hue_lightoff,0.9839029312133789,True,sundurma ışıklarını kapat
+6074,test,iot_hue_lightoff,iot_hue_lightoff,0.980809211730957,True,akşam dokuz buçukta yatak odası ışıklarını kapat
+6174,test,iot_hue_lightup,iot_hue_lightup,0.984334409236908,True,burayı daha parlak yap

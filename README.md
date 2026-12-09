@@ -2,7 +2,7 @@
 
 **CIF425 Individual Term Project**
 
-This project will classify Turkish smart-home light commands into four intents using a fine-tuned Turkish DistilBERT model and later demonstrate those predictions with one simulated light. **Current checkpoint: CP2 data collection and preparation. Model training and the Streamlit application are not complete.** See [PROPOSAL.md](PROPOSAL.md) for the approved scope and planned evaluation.
+This project classifies Turkish smart-home light commands into four intents using a fine-tuned Turkish DistilBERT model and will later demonstrate predictions with one simulated light. **CP3 model training and first evaluation are complete. The Streamlit application is not complete.** See [PROPOSAL.md](PROPOSAL.md) for the approved scope.
 
 ## CP2 dataset preparation
 
@@ -40,26 +40,62 @@ See [data/README.md](data/README.md) for the preprocessing rules, file descripti
 
 The separate `data/external_test/natural_turkish_candidates.csv` file contains 80 AI-drafted Turkish candidate commands (20 per intent), all awaiting human review. They are not collected user data and have not been used for training or evaluation.
 
+## CP3 model training and first evaluation
+
+The first fine-tuning run used [`dbmdz/distilbert-base-turkish-cased`](https://huggingface.co/dbmdz/distilbert-base-turkish-cased), selected for Turkish and cased text. The model and tokenizer were loaded from the same immutable Hub revision, `8ecd4d034c2612d4c5940795b4f2552a9f3543d6`. Its pretrained language-model encoder was adapted to the four approved intents with a newly initialized classification head. Text casing and Turkish characters are preserved.
+
+Training used the existing CP2 splits (265 train, 40 validation, 70 test), weighted cross-entropy with inverse-frequency class weights calculated from train only, AdamW, and FP16 mixed precision on the local CUDA GPU. The best checkpoint was chosen by validation macro-F1 at epoch 8; training completed 10 epochs (patience 3). The run used learning rate `2e-5`, batch size `8`, max sequence length `64`, weight decay `0.01`, and seed `425`. Training epochs took 27.96 seconds on an NVIDIA GeForce RTX 3050 Ti Laptop GPU (4 GiB; PyTorch CUDA 13.2). This timing covers the training loop, not model download or evaluation.
+
+| Test result | DistilBERTurk | TF-IDF + Logistic Regression baseline |
+|---|---:|---:|
+| Accuracy | 0.8286 | 0.7857 |
+| Macro precision | 0.7305 | 0.7155 |
+| Macro recall | 0.7703 | 0.7352 |
+| Macro F1 | 0.7333 | 0.7193 |
+
+DistilBERTurk per-class test F1 was `lighton` 0.444 (support 3), `lightoff` 0.929 (29), `lightdim` 0.720 (14), and `lightup` 0.840 (24). In label order `lighton`, `lightoff`, `lightdim`, `lightup`, its confusion matrix (actual rows, predicted columns) was:
+
+| Actual / Predicted | lighton | lightoff | lightdim | lightup |
+|---|---:|---:|---:|---:|
+| lighton | 2 | 0 | 0 | 1 |
+| lightoff | 1 | 26 | 2 | 0 |
+| lightdim | 0 | 1 | 9 | 4 |
+| lightup | 3 | 0 | 0 | 21 |
+
+The test set contains only three `lighton` examples, so its per-class score is highly uncertain. The model confused one `lighton` as `lightup` and three `lightup` as `lighton`; these results are an initial baseline, not evidence of robust generalization. Test rows were read only after the validation-selected checkpoint had been saved. The external Turkish candidate file was not used.
+
+The training script and notebook share the same implementation. For the tested Windows CUDA environment, install dependencies and run:
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install "torch==2.15.0+cu132" --index-url https://download.pytorch.org/whl/cu132
+.\.venv\Scripts\python.exe src\train_model.py
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+The notebook at `notebooks/cp3_training.ipynb` is prepared for a Colab GPU runtime. It installs Transformers and scikit-learn without replacing Colab's preinstalled PyTorch; if CP2 split files are absent, it runs the CP2 pipeline first. The script also checks for identical utterances across splits and stops on leakage. Model weights are written locally to the gitignored `models/distilberturk-best/`; metrics, predictions, reports, configuration, history, and plots are written to `results/`. The full checkpoint is not committed.
+
 ## Repository structure
 
 - `data/`: raw and prepared datasets, sample, and preparation documentation
 - `src/`: data acquisition and preparation code
 - `tests/`: preprocessing and leakage tests
 - `results/`: calculated data statistics, distributions, and visualizations
-- `notebooks/`: later exploration and training work
+- `notebooks/`: CP3 training notebook
 - `app/`: future Streamlit application
 - `report/`: final written report
 
 ## Sources and licenses
 
 - [Amazon MASSIVE 1.1](https://huggingface.co/datasets/AmazonScience/massive), Turkish (`tr-TR`) — CC BY 4.0
-- [DistilBERTurk](https://huggingface.co/dbmdz/distilbert-base-turkish-cased) — planned for CP3; not trained in CP2
+- [DistilBERTurk](https://huggingface.co/dbmdz/distilbert-base-turkish-cased) — CP3 fine-tuning checkpoint
 
 ## Timeline
 
 - [x] CP1: proposal and repository structure — 2026-11-27
 - [x] CP2: data preparation and statistics — 2026-12-04
-- [ ] CP3: initial trained model and evaluation — 2026-12-11
+- [x] CP3: initial trained model and evaluation — 2026-12-09
 - [ ] Final: application, external evaluation, report — 2026-12-18
 
 ## AI assistance and third-party credits

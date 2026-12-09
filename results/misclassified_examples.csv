@@ -1,0 +1,13 @@
+﻿source_id,split,intent,predicted_intent,confidence,correct,utt
+286,test,iot_hue_lighton,iot_hue_lightup,0.9819390177726746,False,mutfaktaki ışıkları yükselt
+468,test,iot_hue_lightdim,iot_hue_lightup,0.9269264936447144,False,ışıkları loşa çevir
+665,test,iot_hue_lightdim,iot_hue_lightup,0.879791259765625,False,ışıkları kısar mısın
+2160,test,iot_hue_lightoff,iot_hue_lighton,0.5928379893302917,False,şimdi uyuyacağım
+2234,test,iot_hue_lightup,iot_hue_lighton,0.7608411312103271,False,göremiyorum ışıkları aç
+2263,test,iot_hue_lightdim,iot_hue_lightup,0.9636425971984863,False,bana mat renk göster
+2264,test,iot_hue_lightup,iot_hue_lighton,0.3646908104419708,False,çalışma odası için açık renk
+3378,test,iot_hue_lightoff,iot_hue_lightdim,0.413637638092041,False,mutfakta ışık olmasın
+3386,test,iot_hue_lightoff,iot_hue_lightdim,0.9549828767776489,False,ışıkları orta seviyeye indir
+5047,test,iot_hue_lightdim,iot_hue_lightoff,0.658028244972229,False,alexa evdeki ışıkları kapat lütfen
+5501,test,iot_hue_lightup,iot_hue_lighton,0.9183653593063354,False,lütfen bütün ışıkları aç
+5988,test,iot_hue_lightdim,iot_hue_lightup,0.9799367189407349,False,ışıkları daha düşük ayarlara ayarla lütfen

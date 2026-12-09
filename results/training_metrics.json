@@ -1,0 +1,161 @@
+{
+  "model_id": "dbmdz/distilbert-base-turkish-cased",
+  "model_revision": "8ecd4d034c2612d4c5940795b4f2552a9f3543d6",
+  "best_epoch": 8,
+  "epochs_completed": 10,
+  "early_stopping_patience": 3,
+  "best_validation_metrics": {
+    "accuracy": 0.975,
+    "macro_precision": 0.9791666666666666,
+    "macro_recall": 0.9821428571428572,
+    "macro_f1": 0.9798711755233493,
+    "per_class": [
+      {
+        "intent": "iot_hue_lighton",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 4
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 11
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "f1_score": 0.9629629629629629,
+        "support": 14
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "precision": 0.9166666666666666,
+        "recall": 1.0,
+        "f1_score": 0.9565217391304348,
+        "support": 11
+      }
+    ],
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        13,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        11
+      ]
+    ],
+    "label_order": [
+      "iot_hue_lighton",
+      "iot_hue_lightoff",
+      "iot_hue_lightdim",
+      "iot_hue_lightup"
+    ],
+    "loss": 0.2705047197639942
+  },
+  "test_metrics": {
+    "accuracy": 0.8285714285714286,
+    "macro_precision": 0.7305426055426056,
+    "macro_recall": 0.7702688834154351,
+    "macro_f1": 0.7332539682539683,
+    "per_class": [
+      {
+        "intent": "iot_hue_lighton",
+        "precision": 0.3333333333333333,
+        "recall": 0.6666666666666666,
+        "f1_score": 0.4444444444444444,
+        "support": 3
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "precision": 0.9629629629629629,
+        "recall": 0.896551724137931,
+        "f1_score": 0.9285714285714286,
+        "support": 29
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "precision": 0.8181818181818182,
+        "recall": 0.6428571428571429,
+        "f1_score": 0.72,
+        "support": 14
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "precision": 0.8076923076923077,
+        "recall": 0.875,
+        "f1_score": 0.84,
+        "support": 24
+      }
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        26,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        9,
+        4
+      ],
+      [
+        3,
+        0,
+        0,
+        21
+      ]
+    ],
+    "label_order": [
+      "iot_hue_lighton",
+      "iot_hue_lightoff",
+      "iot_hue_lightdim",
+      "iot_hue_lightup"
+    ]
+  },
+  "class_weights_train_only": {
+    "iot_hue_lighton": 3.8970588235294117,
+    "iot_hue_lightoff": 0.5711206896551724,
+    "iot_hue_lightdim": 1.1041666666666667,
+    "iot_hue_lightup": 0.9201388888888888
+  },
+  "training_examples": 265,
+  "validation_examples": 40,
+  "test_examples": 70,
+  "training_seconds": 27.96039230000315,
+  "hardware": {
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "torch_cuda_build": "13.2",
+    "cuda_available": true,
+    "gpu_peak_memory_bytes": 1370506240
+  }
+}

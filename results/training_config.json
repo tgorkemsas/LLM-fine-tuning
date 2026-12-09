@@ -1,0 +1,70 @@
+{
+  "model_id": "dbmdz/distilbert-base-turkish-cased",
+  "model_revision": "8ecd4d034c2612d4c5940795b4f2552a9f3543d6",
+  "label2id": {
+    "iot_hue_lighton": 0,
+    "iot_hue_lightoff": 1,
+    "iot_hue_lightdim": 2,
+    "iot_hue_lightup": 3
+  },
+  "id2label": {
+    "0": "iot_hue_lighton",
+    "1": "iot_hue_lightoff",
+    "2": "iot_hue_lightdim",
+    "3": "iot_hue_lightup"
+  },
+  "training_parameters": {
+    "learning_rate": 2e-05,
+    "batch_size": 8,
+    "max_epochs": 10,
+    "max_length": 64,
+    "weight_decay": 0.01,
+    "seed": 425,
+    "early_stopping_patience": 3,
+    "num_workers": 0
+  },
+  "class_weight_formula": "N / (K * class_count); normalized inverse-frequency weights from train only",
+  "class_counts": {
+    "train": {
+      "iot_hue_lighton": 17,
+      "iot_hue_lightoff": 116,
+      "iot_hue_lightdim": 60,
+      "iot_hue_lightup": 72
+    },
+    "validation": {
+      "iot_hue_lighton": 4,
+      "iot_hue_lightoff": 11,
+      "iot_hue_lightdim": 14,
+      "iot_hue_lightup": 11
+    },
+    "test": {
+      "iot_hue_lighton": 3,
+      "iot_hue_lightoff": 29,
+      "iot_hue_lightdim": 14,
+      "iot_hue_lightup": 24
+    }
+  },
+  "class_weights_train_only": {
+    "iot_hue_lighton": 3.8970588235294117,
+    "iot_hue_lightoff": 0.5711206896551724,
+    "iot_hue_lightdim": 1.1041666666666667,
+    "iot_hue_lightup": 0.9201388888888888
+  },
+  "best_epoch": 8,
+  "epochs_completed": 10,
+  "training_seconds": 27.96039230000315,
+  "hardware": {
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "torch_cuda_build": "13.2",
+    "cuda_available": true,
+    "gpu_peak_memory_bytes": 1370506240
+  },
+  "software": {
+    "python": "3.13.15",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.24.1",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5"
+  }
+}
