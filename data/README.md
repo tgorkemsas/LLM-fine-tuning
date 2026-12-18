@@ -62,13 +62,15 @@ Across the splits, 472 target-intent rows became 375 prepared rows. Duplicate an
 
 Character length (minimum–maximum; mean; median) and whitespace-delimited word length for all prepared examples are: train 5–97; 26.86; 25 characters and 1–12; 3.94; 4 words; validation 7–56; 27.45; 26 characters and 2–9; 4.13; 4 words; test 12–59; 27.17; 26 characters and 2–7; 3.94; 4 words. Exact per-class statistics are generated in the results files. Normalization did not change any selected source text; examples are `banyodaki ışığı kapat` → `banyodaki ışığı kapat` and `olly holdeki ışığı kıs` → `olly holdeki ışığı kıs`.
 
-## Separate natural Turkish external-test candidates
+## Human-reviewed synthetic Turkish external test
 
-`data/external_test/natural_turkish_candidates.csv` contains 80 LLM-generated draft utterances, 20 for each of the four intents. They were composed directly in Turkish from the project intent definitions, using varied short commands, polite requests, and conversational phrasing; they were not translated from English and do not rewrite MASSIVE examples. Every row is marked `source=llm_generated_draft` and `review_status=needs_human_review`.
+`data/external_test/natural_turkish_candidates.csv` contains 80 Turkish commands created with AI assistance, with 20 examples for each of the four intents. They were drafted directly in Turkish from the project intent definitions. Every row retains `source=llm_generated_draft` as its provenance and has `review_status=human_verified` after the project owner approved all final texts and labels. The [freeze manifest](external_test/synthetic_external_manifest.json) records the SHA-256 and the review attestation before evaluation.
 
-These are candidate examples, not commands collected from real users. They are separate from the raw and prepared MASSIVE datasets and the training sample, and have not been used for training or evaluation. A human must review wording and labels before any future external evaluation.
+The synthetic dataset was used for external testing only. Independent human-written data has its own [collection guide](external_test/collection_guide.md) and evaluation path.
 
-Duplicate audit used the pipeline's NFC and whitespace normalization. The 80 candidates contain no normalized duplicates and have no exact normalized match against any Turkish utterance in the original MASSIVE train, validation, or test partition. A character-similarity screen found no remaining pair with a `difflib.SequenceMatcher` ratio of 0.82 or higher. During drafting, the original `TR-OFF-018` wording (`Lamba yanıyor kapatır mısın?`) was replaced because it was too close to `TR-OFF-001`; the final `TR-OFF-018` is `Elektrik boşa gitmesin lambayı kapat.` No final candidate was discarded. No clear cross-intent ambiguity was found in the final wording review; all candidates remain pending human review.
+The audit found zero literal or NFC-and-whitespace exact duplicates within the dataset or against the original Turkish MASSIVE splits. A second pass applied Turkish case folding, ignored punctuation differences and used a `SequenceMatcher` cutoff of 0.85. It found five near pairs within the dataset, which the project owner chose to keep before freezing. It found zero case or punctuation variants and zero near pairs against MASSIVE at that cutoff. The [review queue](external_test/candidate_review_queue.csv) and [audit details](../results/data_review_audit.json) list the findings.
+
+Refresh the audit with `python -m src.audit_data --candidates-only`. This command reads the existing MASSIVE files and updates the review queue.
 
 | Intent | Candidate count |
 |---|---:|
@@ -76,6 +78,18 @@ Duplicate audit used the pipeline's NFC and whitespace normalization. The 80 can
 | `iot_hue_lightoff` | 20 |
 | `iot_hue_lightdim` | 20 |
 | `iot_hue_lightup` | 20 |
+
+## User-Guided External Test
+
+[`user_guided_external_test.csv`](external_test/user_guided_external_test.csv) contains 40 Turkish commands, with ten examples per intent. The CSV records user-guided AI assistance and human verification. The wording reflects one user's speech habits.
+
+Before any predictions, the project owner approved new wording for `UG-DIM-02`, `UG-OFF-08` and `UG-OFF-09` solely to remove the three normalized MASSIVE train matches. The other 37 commands and all intent labels were retained. The [revised overlap audit](../results/external_user_guided_test_overlap_audit.json) found zero exact or normalized matches, including case and punctuation variants, across the 16,521 original Turkish MASSIVE records and the 80 frozen synthetic examples. At the same 0.85 character similarity cutoff it found 11 near pairs within the new set, five against the synthetic set, and 37 against MASSIVE. Room names and recurring action templates account for some of these pairs. The approved near matches were retained.
+
+The [User-Guided External Test manifest](external_test/user_guided_external_manifest.json) records the SHA-256 of the approved CSV. The CPU evaluator uses the saved DistilBERTurk model and the TF-IDF + Logistic Regression baseline fitted on CP2 train. Its files use the separate `external_user_guided_test_` prefix.
+
+```powershell
+python -m src.evaluate external --csv data/external_test/user_guided_external_test.csv --manifest data/external_test/user_guided_external_manifest.json --output-dir "$env:TEMP\cif425-evaluation"
+```
 
 ## Outputs
 

@@ -1,0 +1,287 @@
+{
+  "dataset": {
+    "kind": "user_guided",
+    "sha256": "835d44af7629a64084fa1821938a3f050e4a4174b0301e1e2e8f8612d5fbe6b8",
+    "rows": 40,
+    "class_counts": {
+      "iot_hue_lighton": 10,
+      "iot_hue_lightoff": 10,
+      "iot_hue_lightdim": 10,
+      "iot_hue_lightup": 10
+    },
+    "collection_note": "User-Guided External Test. The project owner approved 40 AI-assisted Turkish commands based on their own speech habits. Before any predictions, the owner approved replacements for UG-DIM-02, UG-OFF-08 and UG-OFF-09 solely to remove normalized MASSIVE overlaps. No intent labels changed. The overlap audit lists the original and revised wording."
+  },
+  "model_metrics": {
+    "accuracy": 0.95,
+    "macro_precision": 0.9522727272727273,
+    "macro_recall": 0.95,
+    "macro_f1": 0.949937343358396,
+    "per_class": [
+      {
+        "intent": "iot_hue_lighton",
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1_score": 0.9523809523809523,
+        "support": 10
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 10
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1_score": 0.9,
+        "support": 10
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1_score": 0.9473684210526315,
+        "support": 10
+      }
+    ],
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        9
+      ]
+    ],
+    "label_order": [
+      "iot_hue_lighton",
+      "iot_hue_lightoff",
+      "iot_hue_lightdim",
+      "iot_hue_lightup"
+    ]
+  },
+  "baseline_metrics": {
+    "accuracy": 0.975,
+    "macro_precision": 0.9772727272727273,
+    "macro_recall": 0.975,
+    "macro_f1": 0.9749373433583959,
+    "per_class": [
+      {
+        "intent": "iot_hue_lighton",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 10
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 10
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1_score": 0.9473684210526315,
+        "support": 10
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1_score": 0.9523809523809523,
+        "support": 10
+      }
+    ],
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        10
+      ]
+    ],
+    "label_order": [
+      "iot_hue_lighton",
+      "iot_hue_lightoff",
+      "iot_hue_lightdim",
+      "iot_hue_lightup"
+    ]
+  },
+  "cp3_official_test_metrics": {
+    "accuracy": 0.8285714285714286,
+    "macro_precision": 0.7305426055426056,
+    "macro_recall": 0.7702688834154351,
+    "macro_f1": 0.7332539682539683,
+    "per_class": [
+      {
+        "intent": "iot_hue_lighton",
+        "precision": 0.3333333333333333,
+        "recall": 0.6666666666666666,
+        "f1_score": 0.4444444444444444,
+        "support": 3
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "precision": 0.9629629629629629,
+        "recall": 0.896551724137931,
+        "f1_score": 0.9285714285714286,
+        "support": 29
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "precision": 0.8181818181818182,
+        "recall": 0.6428571428571429,
+        "f1_score": 0.72,
+        "support": 14
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "precision": 0.8076923076923077,
+        "recall": 0.875,
+        "f1_score": 0.84,
+        "support": 24
+      }
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        26,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        9,
+        4
+      ],
+      [
+        3,
+        0,
+        0,
+        21
+      ]
+    ],
+    "label_order": [
+      "iot_hue_lighton",
+      "iot_hue_lightoff",
+      "iot_hue_lightdim",
+      "iot_hue_lightup"
+    ]
+  },
+  "device": "cpu",
+  "cp3_official_baseline_metrics": {
+    "accuracy": 0.7857142857142857,
+    "macro_precision": 0.7155483405483405,
+    "macro_recall": 0.7351703612479474,
+    "macro_f1": 0.719265811587793,
+    "per_class": [
+      {
+        "intent": "iot_hue_lighton",
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1_score": 0.5714285714285714,
+        "support": 3
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "precision": 0.8571428571428571,
+        "recall": 0.8275862068965517,
+        "f1_score": 0.8421052631578947,
+        "support": 29
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "precision": 0.7272727272727273,
+        "recall": 0.5714285714285714,
+        "f1_score": 0.64,
+        "support": 14
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "precision": 0.7777777777777778,
+        "recall": 0.875,
+        "f1_score": 0.8235294117647058,
+        "support": 24
+      }
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        24,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        8,
+        3
+      ],
+      [
+        2,
+        1,
+        0,
+        21
+      ]
+    ],
+    "label_order": [
+      "iot_hue_lighton",
+      "iot_hue_lightoff",
+      "iot_hue_lightdim",
+      "iot_hue_lightup"
+    ]
+  }
+}

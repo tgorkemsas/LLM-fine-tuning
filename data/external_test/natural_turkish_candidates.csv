@@ -1,81 +1,81 @@
 candidate_id,intent,utt,source,review_status
-TR-ON-001,iot_hue_lighton,Işığı yakar mısın?,llm_generated_draft,needs_human_review
-TR-ON-002,iot_hue_lighton,Lambayı aç.,llm_generated_draft,needs_human_review
-TR-ON-003,iot_hue_lighton,Odanın ışığını açabilir misin?,llm_generated_draft,needs_human_review
-TR-ON-004,iot_hue_lighton,Akşam oldu lambayı yakalım.,llm_generated_draft,needs_human_review
-TR-ON-005,iot_hue_lighton,Şu lambayı çalıştır.,llm_generated_draft,needs_human_review
-TR-ON-006,iot_hue_lighton,Koridoru görebilmek için ışığı aç.,llm_generated_draft,needs_human_review
-TR-ON-007,iot_hue_lighton,Karanlık çöktü lambayı yak.,llm_generated_draft,needs_human_review
-TR-ON-008,iot_hue_lighton,Yeterince göremiyorum lambayı yakar mısın?,llm_generated_draft,needs_human_review
-TR-ON-009,iot_hue_lighton,Biraz ışık gelsin lambayı yak.,llm_generated_draft,needs_human_review
-TR-ON-010,iot_hue_lighton,Hadi ışığı açalım.,llm_generated_draft,needs_human_review
-TR-ON-011,iot_hue_lighton,Salonun ışığını yak.,llm_generated_draft,needs_human_review
-TR-ON-012,iot_hue_lighton,Lambayı yakıver.,llm_generated_draft,needs_human_review
-TR-ON-013,iot_hue_lighton,Şurayı görebilmem için ışığı açabilir misin?,llm_generated_draft,needs_human_review
-TR-ON-014,iot_hue_lighton,Işık lazım oldu yakalım şunu.,llm_generated_draft,needs_human_review
-TR-ON-015,iot_hue_lighton,Akşam otururken lambayı aç.,llm_generated_draft,needs_human_review
-TR-ON-016,iot_hue_lighton,Lambayı açsan iyi olur.,llm_generated_draft,needs_human_review
-TR-ON-017,iot_hue_lighton,Işık kapalı kaldı açar mısın?,llm_generated_draft,needs_human_review
-TR-ON-018,iot_hue_lighton,Şu lambayı açıp odayı aydınlat.,llm_generated_draft,needs_human_review
-TR-ON-019,iot_hue_lighton,Karanlıkta kalmayalım ışığı açalım.,llm_generated_draft,needs_human_review
-TR-ON-020,iot_hue_lighton,Ben geldim lambayı yak.,llm_generated_draft,needs_human_review
-TR-OFF-001,iot_hue_lightoff,Lambayı kapatır mısın?,llm_generated_draft,needs_human_review
-TR-OFF-002,iot_hue_lightoff,Işığı söndür.,llm_generated_draft,needs_human_review
-TR-OFF-003,iot_hue_lightoff,Artık ışığa gerek yok lambayı kapat.,llm_generated_draft,needs_human_review
-TR-OFF-004,iot_hue_lightoff,Yatmaya geçiyorum ışığı kapatalım.,llm_generated_draft,needs_human_review
-TR-OFF-005,iot_hue_lightoff,Lambayı söndürüp çıkalım.,llm_generated_draft,needs_human_review
-TR-OFF-006,iot_hue_lightoff,Şu ışığı kapatıver.,llm_generated_draft,needs_human_review
-TR-OFF-007,iot_hue_lightoff,Biraz gözümü dinlendireyim lambayı kapat.,llm_generated_draft,needs_human_review
-TR-OFF-008,iot_hue_lightoff,Işık açık kalmış kapatır mısın?,llm_generated_draft,needs_human_review
-TR-OFF-009,iot_hue_lightoff,Lambayı kapatabilir miyiz?,llm_generated_draft,needs_human_review
-TR-OFF-010,iot_hue_lightoff,Oda yeterince aydınlık ışığı söndür.,llm_generated_draft,needs_human_review
-TR-OFF-011,iot_hue_lightoff,Şimdi lambayı kapatsana.,llm_generated_draft,needs_human_review
-TR-OFF-012,iot_hue_lightoff,Işık fazla geldi söndürelim.,llm_generated_draft,needs_human_review
-TR-OFF-013,iot_hue_lightoff,İşimiz bitti lambayı kapat.,llm_generated_draft,needs_human_review
-TR-OFF-014,iot_hue_lightoff,Uyumadan önce ışığı söndür.,llm_generated_draft,needs_human_review
-TR-OFF-015,iot_hue_lightoff,Müsaitsen lambayı kapatır mısın?,llm_generated_draft,needs_human_review
-TR-OFF-016,iot_hue_lightoff,Işığı kapatalım artık.,llm_generated_draft,needs_human_review
-TR-OFF-017,iot_hue_lightoff,Biraz dinleneyim lambayı kapat lütfen.,llm_generated_draft,needs_human_review
-TR-OFF-018,iot_hue_lightoff,Elektrik boşa gitmesin lambayı kapat.,llm_generated_draft,needs_human_review
-TR-OFF-019,iot_hue_lightoff,Şu ışığı kapat da uyuyalım.,llm_generated_draft,needs_human_review
-TR-OFF-020,iot_hue_lightoff,Çıkarken lambayı söndür.,llm_generated_draft,needs_human_review
-TR-DIM-001,iot_hue_lightdim,Işığı biraz kısar mısın?,llm_generated_draft,needs_human_review
-TR-DIM-002,iot_hue_lightdim,Parlaklığı biraz azalt.,llm_generated_draft,needs_human_review
-TR-DIM-003,iot_hue_lightdim,Lamba çok parlak seviyesini düşür.,llm_generated_draft,needs_human_review
-TR-DIM-004,iot_hue_lightdim,Film izlerken ışığı loşlaştırabilir miyiz?,llm_generated_draft,needs_human_review
-TR-DIM-005,iot_hue_lightdim,Lambanın parlaklığını bir kademe indir.,llm_generated_draft,needs_human_review
-TR-DIM-006,iot_hue_lightdim,Işık gözümü alıyor biraz kısalım.,llm_generated_draft,needs_human_review
-TR-DIM-007,iot_hue_lightdim,Biraz daha loş olsun parlaklığı düşür.,llm_generated_draft,needs_human_review
-TR-DIM-008,iot_hue_lightdim,Işığı hafifçe azaltır mısın?,llm_generated_draft,needs_human_review
-TR-DIM-009,iot_hue_lightdim,Parlaklık çok yüksek biraz aşağı çek.,llm_generated_draft,needs_human_review
-TR-DIM-010,iot_hue_lightdim,Şu lambayı biraz kıs.,llm_generated_draft,needs_human_review
-TR-DIM-011,iot_hue_lightdim,Işığın şiddetini azalt.,llm_generated_draft,needs_human_review
-TR-DIM-012,iot_hue_lightdim,Lamba fazla aydınlatıyor ışığı kıs.,llm_generated_draft,needs_human_review
-TR-DIM-013,iot_hue_lightdim,Işığı biraz loşlaştıralım.,llm_generated_draft,needs_human_review
-TR-DIM-014,iot_hue_lightdim,Parlaklık ayarını bir miktar aşağı alabilir misin?,llm_generated_draft,needs_human_review
-TR-DIM-015,iot_hue_lightdim,Bu kadar ışık yeter parlaklığı azalt.,llm_generated_draft,needs_human_review
-TR-DIM-016,iot_hue_lightdim,Oda fazla aydınlık oldu lambayı kıs.,llm_generated_draft,needs_human_review
-TR-DIM-017,iot_hue_lightdim,Işık gözüme fazla geliyor biraz loşlaştır.,llm_generated_draft,needs_human_review
-TR-DIM-018,iot_hue_lightdim,Parlaklığı iki kademe düşür.,llm_generated_draft,needs_human_review
-TR-DIM-019,iot_hue_lightdim,Lambanın verdiği ışığı biraz azaltalım.,llm_generated_draft,needs_human_review
-TR-DIM-020,iot_hue_lightdim,Şu an fazla aydınlık ışığın seviyesini aşağı indir.,llm_generated_draft,needs_human_review
-TR-UP-001,iot_hue_lightup,Parlaklığı biraz artırır mısın?,llm_generated_draft,needs_human_review
-TR-UP-002,iot_hue_lightup,Lambayı biraz daha parlak yap.,llm_generated_draft,needs_human_review
-TR-UP-003,iot_hue_lightup,Işığın seviyesini yükselt.,llm_generated_draft,needs_human_review
-TR-UP-004,iot_hue_lightup,Oda hâlâ loş parlaklığı artır.,llm_generated_draft,needs_human_review
-TR-UP-005,iot_hue_lightup,Bir kademe daha aydınlık olsun ışığı güçlendir.,llm_generated_draft,needs_human_review
-TR-UP-006,iot_hue_lightup,Lambanın parlaklığını yükseltir misin?,llm_generated_draft,needs_human_review
-TR-UP-007,iot_hue_lightup,Işık az geliyor parlaklığını biraz yükselt.,llm_generated_draft,needs_human_review
-TR-UP-008,iot_hue_lightup,Şu lambanın parlaklığını bir tık yükselt.,llm_generated_draft,needs_human_review
-TR-UP-009,iot_hue_lightup,Odayı biraz daha aydınlatalım lambanın parlaklığını artır.,llm_generated_draft,needs_human_review
-TR-UP-010,iot_hue_lightup,Işığın gücünü bir kademe artır.,llm_generated_draft,needs_human_review
-TR-UP-011,iot_hue_lightup,Parlaklığı iki kademe yukarı çıkar.,llm_generated_draft,needs_human_review
-TR-UP-012,iot_hue_lightup,Daha net görebilmem için ışığın parlaklığını artır.,llm_generated_draft,needs_human_review
-TR-UP-013,iot_hue_lightup,Işığı az daha parlak ayarla.,llm_generated_draft,needs_human_review
-TR-UP-014,iot_hue_lightup,Işık sönük kalıyor parlaklığını yükselt.,llm_generated_draft,needs_human_review
-TR-UP-015,iot_hue_lightup,Aydınlık biraz artsın lambanın parlaklık seviyesini yükselt.,llm_generated_draft,needs_human_review
-TR-UP-016,iot_hue_lightup,Parlaklık ayarını biraz yukarı alır mısın?,llm_generated_draft,needs_human_review
-TR-UP-017,iot_hue_lightup,Lambanın ışığını biraz güçlendir.,llm_generated_draft,needs_human_review
-TR-UP-018,iot_hue_lightup,Aydınlatmanın parlaklığını artır.,llm_generated_draft,needs_human_review
-TR-UP-019,iot_hue_lightup,Biraz daha parlak olsun ışığın şiddetini artır.,llm_generated_draft,needs_human_review
-TR-UP-020,iot_hue_lightup,Burası loş kaldı lambanın ışığını biraz yükselt.,llm_generated_draft,needs_human_review
+TR-ON-001,iot_hue_lighton,Karanlık oldu lambayı açsana.,llm_generated_draft,human_verified
+TR-ON-002,iot_hue_lighton,Lambayı yakar mısın?,llm_generated_draft,human_verified
+TR-ON-003,iot_hue_lighton,Çok karanlık oldu ışığı aç.,llm_generated_draft,human_verified
+TR-ON-004,iot_hue_lighton,Salonun ışığını açsana.,llm_generated_draft,human_verified
+TR-ON-005,iot_hue_lighton,Karanlıkta kaldım ışığı yak.,llm_generated_draft,human_verified
+TR-ON-006,iot_hue_lighton,Geldim ışığı aç.,llm_generated_draft,human_verified
+TR-ON-007,iot_hue_lighton,Hava karardı lambayı yak.,llm_generated_draft,human_verified
+TR-ON-008,iot_hue_lighton,Odanın ışığını açar mısın?,llm_generated_draft,human_verified
+TR-ON-009,iot_hue_lighton,Lambayı yakabilir misin?,llm_generated_draft,human_verified
+TR-ON-010,iot_hue_lighton,Şu ışığı yakıver.,llm_generated_draft,human_verified
+TR-ON-011,iot_hue_lighton,Mutfaktaki lambayı aç.,llm_generated_draft,human_verified
+TR-ON-012,iot_hue_lighton,Lamba kapalı açsana.,llm_generated_draft,human_verified
+TR-ON-013,iot_hue_lighton,Hiçbir şey göremiyorum ışığı aç.,llm_generated_draft,human_verified
+TR-ON-014,iot_hue_lighton,Koridorun ışığını yak.,llm_generated_draft,human_verified
+TR-ON-015,iot_hue_lighton,Kalktım lambayı aç.,llm_generated_draft,human_verified
+TR-ON-016,iot_hue_lighton,Ders çalışacağım ışığı yak.,llm_generated_draft,human_verified
+TR-ON-017,iot_hue_lighton,Işıkları açalım artık.,llm_generated_draft,human_verified
+TR-ON-018,iot_hue_lighton,Lambayı da aç lütfen.,llm_generated_draft,human_verified
+TR-ON-019,iot_hue_lighton,Perdeleri kapattım ışığı aç.,llm_generated_draft,human_verified
+TR-ON-020,iot_hue_lighton,Yemek yiyeceğiz ışığı yak.,llm_generated_draft,human_verified
+TR-OFF-001,iot_hue_lightoff,Işık yanmasın artık kapat.,llm_generated_draft,human_verified
+TR-OFF-002,iot_hue_lightoff,Uykum geldi lambayı kapat.,llm_generated_draft,human_verified
+TR-OFF-003,iot_hue_lightoff,Yatacağım ışığı söndür.,llm_generated_draft,human_verified
+TR-OFF-004,iot_hue_lightoff,Yatağa geçtim lambayı kapat.,llm_generated_draft,human_verified
+TR-OFF-005,iot_hue_lightoff,Evden çıkıyorum ışığı kapat.,llm_generated_draft,human_verified
+TR-OFF-006,iot_hue_lightoff,Işık açık kalmış kapat.,llm_generated_draft,human_verified
+TR-OFF-007,iot_hue_lightoff,Işığı söndürür müsün?,llm_generated_draft,human_verified
+TR-OFF-008,iot_hue_lightoff,Hadi ışığı kapatalım.,llm_generated_draft,human_verified
+TR-OFF-009,iot_hue_lightoff,Lambayı açık unutmuşum kapat.,llm_generated_draft,human_verified
+TR-OFF-010,iot_hue_lightoff,Artık ışığı kapatabilirsin.,llm_generated_draft,human_verified
+TR-OFF-011,iot_hue_lightoff,Salonun ışığını söndür.,llm_generated_draft,human_verified
+TR-OFF-012,iot_hue_lightoff,Sabah oldu ışığı kapat.,llm_generated_draft,human_verified
+TR-OFF-013,iot_hue_lightoff,Şu lambayı kapatıver.,llm_generated_draft,human_verified
+TR-OFF-014,iot_hue_lightoff,Boşuna yanmasın ışığı kapat.,llm_generated_draft,human_verified
+TR-OFF-015,iot_hue_lightoff,Işığa gerek kalmadı söndür.,llm_generated_draft,human_verified
+TR-OFF-016,iot_hue_lightoff,Lambayı da kapat lütfen.,llm_generated_draft,human_verified
+TR-OFF-017,iot_hue_lightoff,Işığı kapat da uyuyayım.,llm_generated_draft,human_verified
+TR-OFF-018,iot_hue_lightoff,Odadan çıktım ışığı söndür.,llm_generated_draft,human_verified
+TR-OFF-019,iot_hue_lightoff,Mutfakta ışık yanıyor kapatır mısın?,llm_generated_draft,human_verified
+TR-OFF-020,iot_hue_lightoff,Güneş çıktı lambayı kapat.,llm_generated_draft,human_verified
+TR-DIM-001,iot_hue_lightdim,Işığı biraz kıs.,llm_generated_draft,human_verified
+TR-DIM-002,iot_hue_lightdim,Parlaklığı biraz azaltsana.,llm_generated_draft,human_verified
+TR-DIM-003,iot_hue_lightdim,Çok parlak olmuş biraz kıs.,llm_generated_draft,human_verified
+TR-DIM-004,iot_hue_lightdim,Gözümü alıyor ışığı kıs.,llm_generated_draft,human_verified
+TR-DIM-005,iot_hue_lightdim,Işık biraz daha loş olsun.,llm_generated_draft,human_verified
+TR-DIM-006,iot_hue_lightdim,Film açacağım ışığı kıs.,llm_generated_draft,human_verified
+TR-DIM-007,iot_hue_lightdim,Işığı bir tık kısar mısın?,llm_generated_draft,human_verified
+TR-DIM-008,iot_hue_lightdim,Bu kadar parlak olmasın.,llm_generated_draft,human_verified
+TR-DIM-009,iot_hue_lightdim,Lambayı azıcık kıs.,llm_generated_draft,human_verified
+TR-DIM-010,iot_hue_lightdim,Parlaklığı biraz düşür.,llm_generated_draft,human_verified
+TR-DIM-011,iot_hue_lightdim,Işık çok fazla geliyor biraz kıs.,llm_generated_draft,human_verified
+TR-DIM-012,iot_hue_lightdim,Şu ışığı biraz kıssana.,llm_generated_draft,human_verified
+TR-DIM-013,iot_hue_lightdim,Loş ışıkta oturalım lambayı kıs.,llm_generated_draft,human_verified
+TR-DIM-014,iot_hue_lightdim,Parlaklığı biraz daha azalt.,llm_generated_draft,human_verified
+TR-DIM-015,iot_hue_lightdim,Işığı iyice kıs.,llm_generated_draft,human_verified
+TR-DIM-016,iot_hue_lightdim,Başım ağrıyor ışığı biraz kıs.,llm_generated_draft,human_verified
+TR-DIM-017,iot_hue_lightdim,Lamba çok parlak biraz kısabilir misin?,llm_generated_draft,human_verified
+TR-DIM-018,iot_hue_lightdim,Işığı kapatma sadece kıs.,llm_generated_draft,human_verified
+TR-DIM-019,iot_hue_lightdim,Uyumadan önce ışığı biraz kısalım.,llm_generated_draft,human_verified
+TR-DIM-020,iot_hue_lightdim,Işıkları fazla açmışsın biraz kıs.,llm_generated_draft,human_verified
+TR-UP-001,iot_hue_lightup,Parlaklığı azıcık artır.,llm_generated_draft,human_verified
+TR-UP-002,iot_hue_lightup,Işığın parlaklığını biraz artır.,llm_generated_draft,human_verified
+TR-UP-003,iot_hue_lightup,Çok loş oldu parlaklığı artır.,llm_generated_draft,human_verified
+TR-UP-004,iot_hue_lightup,Bir tık daha parlak olsun.,llm_generated_draft,human_verified
+TR-UP-005,iot_hue_lightup,Parlaklığı yükselt.,llm_generated_draft,human_verified
+TR-UP-006,iot_hue_lightup,Kitap okuyacağım parlaklığı artır.,llm_generated_draft,human_verified
+TR-UP-007,iot_hue_lightup,Parlaklığı biraz daha artır.,llm_generated_draft,human_verified
+TR-UP-008,iot_hue_lightup,Lamba çok loş biraz daha parlak olsun.,llm_generated_draft,human_verified
+TR-UP-009,iot_hue_lightup,Işık çok az geliyor parlaklığı artır.,llm_generated_draft,human_verified
+TR-UP-010,iot_hue_lightup,Lamba biraz daha parlak olsun.,llm_generated_draft,human_verified
+TR-UP-011,iot_hue_lightup,Parlaklığı bir tık artırır mısın?,llm_generated_draft,human_verified
+TR-UP-012,iot_hue_lightup,Işık çok kısık kalmış parlaklığı artır.,llm_generated_draft,human_verified
+TR-UP-013,iot_hue_lightup,Işık açık ama çok loş parlaklığı artır.,llm_generated_draft,human_verified
+TR-UP-014,iot_hue_lightup,Ders çalışacağım parlaklığı yükselt.,llm_generated_draft,human_verified
+TR-UP-015,iot_hue_lightup,Bu parlaklık yetmiyor biraz artır.,llm_generated_draft,human_verified
+TR-UP-016,iot_hue_lightup,Lambanın parlaklığını yükselt.,llm_generated_draft,human_verified
+TR-UP-017,iot_hue_lightup,Azıcık daha parlak yapar mısın?,llm_generated_draft,human_verified
+TR-UP-018,iot_hue_lightup,Parlaklığı biraz daha artırsana.,llm_generated_draft,human_verified
+TR-UP-019,iot_hue_lightup,Yazıları okuyamıyorum parlaklığı artır.,llm_generated_draft,human_verified
+TR-UP-020,iot_hue_lightup,Işık açık ama çok loş parlaklığı yükselt.,llm_generated_draft,human_verified

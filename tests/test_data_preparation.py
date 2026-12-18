@@ -114,13 +114,13 @@ def test_sample_selection_is_seeded_and_balanced():
     }
 
 
-def test_external_candidates_are_balanced_unique_and_marked_for_review():
+def test_external_candidates_are_balanced_unique_and_human_verified():
     path = Path(__file__).resolve().parents[1] / "data" / "external_test" / "natural_turkish_candidates.csv"
     with path.open(encoding="utf-8-sig", newline="") as handle:
         candidates = list(csv.DictReader(handle))
     assert len(candidates) == 80
     assert Counter(row["intent"] for row in candidates) == {label: 20 for label in TARGET_INTENTS}
     assert all(row["source"] == "llm_generated_draft" for row in candidates)
-    assert all(row["review_status"] == "needs_human_review" for row in candidates)
+    assert all(row["review_status"] == "human_verified" for row in candidates)
     normalized = [normalize_utterance(row["utt"]) for row in candidates]
     assert len(set(normalized)) == 80

@@ -1,0 +1,12 @@
+{
+  "kind": "synthetic",
+  "sha256": "fed7f6e9a0b685d4bd91389c5e927c117d56092f0c6d0a8c4a1de537884f01c1",
+  "rows": 80,
+  "class_counts": {
+    "iot_hue_lighton": 20,
+    "iot_hue_lightoff": 20,
+    "iot_hue_lightdim": 20,
+    "iot_hue_lightup": 20
+  },
+  "collection_note": "The 80 Turkish commands were created with AI assistance. The project owner reviewed and approved all final texts and intent labels before predictions. The five audited near pairs were intentionally retained. This set is separate from independent human-authored external data."
+}

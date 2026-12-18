@@ -1,0 +1,3 @@
+﻿example_id,utt,intent,predicted_intent,confidence,correct
+UG-DIM-03,"Film izleyeceğim, ışıkların parlaklığını düşür.",iot_hue_lightdim,iot_hue_lighton,0.42425939440727234,False
+UG-UP-10,Lambanın parlaklığını en yüksek seviyeye çıkar.,iot_hue_lightup,iot_hue_lightdim,0.9251822233200073,False

@@ -1,0 +1,54 @@
+{
+  "device": "cpu",
+  "load_and_predict_seconds": 13.693009100010386,
+  "examples": [
+    {
+      "utt": "Lambayı yakar mısın?",
+      "expected_example_intent": "iot_hue_lighton",
+      "predicted_intent": "iot_hue_lighton",
+      "confidence": 0.5568332076072693,
+      "probabilities": {
+        "iot_hue_lighton": 0.5568332076072693,
+        "iot_hue_lightoff": 0.2353089153766632,
+        "iot_hue_lightdim": 0.12339319288730621,
+        "iot_hue_lightup": 0.08446460217237473
+      }
+    },
+    {
+      "utt": "Işığı kapat lütfen.",
+      "expected_example_intent": "iot_hue_lightoff",
+      "predicted_intent": "iot_hue_lightoff",
+      "confidence": 0.9816592335700989,
+      "probabilities": {
+        "iot_hue_lighton": 0.007157128304243088,
+        "iot_hue_lightoff": 0.9816592335700989,
+        "iot_hue_lightdim": 0.005662003066390753,
+        "iot_hue_lightup": 0.005521585699170828
+      }
+    },
+    {
+      "utt": "Parlaklığı biraz azalt.",
+      "expected_example_intent": "iot_hue_lightdim",
+      "predicted_intent": "iot_hue_lightdim",
+      "confidence": 0.9572339653968811,
+      "probabilities": {
+        "iot_hue_lighton": 0.022060668095946312,
+        "iot_hue_lightoff": 0.006666732020676136,
+        "iot_hue_lightdim": 0.9572339653968811,
+        "iot_hue_lightup": 0.014038687571883202
+      }
+    },
+    {
+      "utt": "Işığın parlaklığını artır.",
+      "expected_example_intent": "iot_hue_lightup",
+      "predicted_intent": "iot_hue_lightup",
+      "confidence": 0.98226398229599,
+      "probabilities": {
+        "iot_hue_lighton": 0.004324045497924089,
+        "iot_hue_lightoff": 0.005266085267066956,
+        "iot_hue_lightdim": 0.008145933970808983,
+        "iot_hue_lightup": 0.98226398229599
+      }
+    }
+  ]
+}

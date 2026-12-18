@@ -1,103 +1,143 @@
-# Turkish Smart Home Command Understanding
+# Turkish Smart Home Light Control Using Fine-Tuned DistilBERTurk
 
-**CIF425 Individual Term Project**
+CIF425 individual term project. Turkish-speaking users can type a command to control one simulated light. The supported intents are `iot_hue_lighton` (switch on), `iot_hue_lightoff` (switch off), `iot_hue_lightdim` (lower brightness) and `iot_hue_lightup` (raise brightness).
 
-This project classifies Turkish smart-home light commands into four intents using a fine-tuned Turkish DistilBERT model and will later demonstrate predictions with one simulated light. **CP3 model training and first evaluation are complete. The Streamlit application is not complete.** See [PROPOSAL.md](PROPOSAL.md) for the approved scope.
+![Streamlit control panel](report/images/control_panel.png)
 
-## CP2 dataset preparation
+## Setup
 
-The data pipeline uses Amazon MASSIVE 1.1, Turkish locale (`tr-TR`), from the official [AmazonScience/MASSIVE Hugging Face repository](https://huggingface.co/datasets/AmazonScience/massive), under **CC BY 4.0**. It selects exactly `iot_hue_lighton`, `iot_hue_lightoff`, `iot_hue_lightdim`, and `iot_hue_lightup` and preserves official train, validation, and test partitions. The source revision is pinned in code and the executed revision, file checksums, actual row counts, cleaning audit, and statistics are recorded in the generated outputs.
-
-### Measured CP2 data summary
-
-The run used [official revision `bdbbb020e3ac75ee686f5187495995efb8d5a3b4`](https://huggingface.co/datasets/AmazonScience/massive/tree/bdbbb020e3ac75ee686f5187495995efb8d5a3b4/all_1.1). The Parquet source contains 598,728 / 105,716 / 154,648 rows across all locales for train / validation / test; after filtering `tr-TR`, the official partitions contain 11,514 / 2,033 / 2,974 rows. Of these, 327 / 51 / 94 rows belong to the four target intents before cleaning, and 265 / 40 / 70 remain after preparation (375 total).
-
-| Intent | Train n (%) | Validation n (%) | Test n (%) | Total |
-|---|---:|---:|---:|---:|
-| `iot_hue_lighton` | 17 (6.42%) | 4 (10.00%) | 3 (4.29%) | 24 |
-| `iot_hue_lightoff` | 116 (43.77%) | 11 (27.50%) | 29 (41.43%) | 156 |
-| `iot_hue_lightdim` | 60 (22.64%) | 14 (35.00%) | 14 (20.00%) | 88 |
-| `iot_hue_lightup` | 72 (27.17%) | 11 (27.50%) | 24 (34.29%) | 107 |
-
-There were no missing labels among Turkish source records and no missing or empty utterances among selected target-intent records; normalization changed 0 selected utterances. The target filter excluded 16,049 non-target Turkish records. Deduplication found 42 normalized-duplicate groups; 5 conflicting-label groups (29 records) were excluded, then 39 same-split duplicates and 29 same-label cross-split duplicates were removed. The cleaned splits have no shared normalized text. `iot_hue_lighton` is sparsely represented (24 examples total, including 3 in test); its scope is unchanged, and per-class results should be interpreted with that limitation.
-
-Prepared text lengths (characters, then whitespace-delimited words) were: train 5–97, mean 26.86, median 25; 1–12, mean 3.94, median 4. Validation 7–56, mean 27.45, median 26; 2–9, mean 4.13, median 4. Test 12–59, mean 27.17, median 26; 2–7, mean 3.94, median 4. Per-class values are in `results/text_length_statistics.csv` and `results/data_statistics.json`. Since the source already met NFC and whitespace rules, the before/after examples are unchanged, for example `banyodaki ışığı kapat` → `banyodaki ışığı kapat` and `olly holdeki ışığı kıs` → `olly holdeki ışığı kıs`.
-
-Install the CP2 dependencies and run the complete download and preparation pipeline from the repository root:
+The tested setup uses 64-bit Python 3.13.15 on Windows. The application and evaluation run on CPU. The initial model and dataset downloads need internet access. Cloning the private GitHub repository requires repository access.
 
 ```powershell
-python -m pip install -r requirements.txt
-python src/data_preparation.py
-```
-
-Run tests with:
-
-```powershell
-python -m pytest
-```
-
-See [data/README.md](data/README.md) for the preprocessing rules, file descriptions, offline rerun command, license, and data outputs. The pipeline writes complete cleaned partitions under `data/processed/` and a small real training sample at `data/sample/processed_sample.csv`. Raw and complete processed data are gitignored. Actual class counts and text length statistics are generated in `results/` from the downloaded source; they are not hardcoded.
-
-The separate `data/external_test/natural_turkish_candidates.csv` file contains 80 AI-drafted Turkish candidate commands (20 per intent), all awaiting human review. They are not collected user data and have not been used for training or evaluation.
-
-## CP3 model training and first evaluation
-
-The first fine-tuning run used [`dbmdz/distilbert-base-turkish-cased`](https://huggingface.co/dbmdz/distilbert-base-turkish-cased), selected for Turkish and cased text. The model and tokenizer were loaded from the same immutable Hub revision, `8ecd4d034c2612d4c5940795b4f2552a9f3543d6`. Its pretrained language-model encoder was adapted to the four approved intents with a newly initialized classification head. Text casing and Turkish characters are preserved.
-
-Training used the existing CP2 splits (265 train, 40 validation, 70 test), weighted cross-entropy with inverse-frequency class weights calculated from train only, AdamW, and FP16 mixed precision on the local CUDA GPU. The best checkpoint was chosen by validation macro-F1 at epoch 8; training completed 10 epochs (patience 3). The run used learning rate `2e-5`, batch size `8`, max sequence length `64`, weight decay `0.01`, and seed `425`. Training epochs took 27.96 seconds on an NVIDIA GeForce RTX 3050 Ti Laptop GPU (4 GiB; PyTorch CUDA 13.2). This timing covers the training loop, not model download or evaluation.
-
-| Test result | DistilBERTurk | TF-IDF + Logistic Regression baseline |
-|---|---:|---:|
-| Accuracy | 0.8286 | 0.7857 |
-| Macro precision | 0.7305 | 0.7155 |
-| Macro recall | 0.7703 | 0.7352 |
-| Macro F1 | 0.7333 | 0.7193 |
-
-DistilBERTurk per-class test F1 was `lighton` 0.444 (support 3), `lightoff` 0.929 (29), `lightdim` 0.720 (14), and `lightup` 0.840 (24). In label order `lighton`, `lightoff`, `lightdim`, `lightup`, its confusion matrix (actual rows, predicted columns) was:
-
-| Actual / Predicted | lighton | lightoff | lightdim | lightup |
-|---|---:|---:|---:|---:|
-| lighton | 2 | 0 | 0 | 1 |
-| lightoff | 1 | 26 | 2 | 0 |
-| lightdim | 0 | 1 | 9 | 4 |
-| lightup | 3 | 0 | 0 | 21 |
-
-The test set contains only three `lighton` examples, so its per-class score is highly uncertain. The model confused one `lighton` as `lightup` and three `lightup` as `lighton`; these results are an initial baseline, not evidence of robust generalization. Test rows were read only after the validation-selected checkpoint had been saved. The external Turkish candidate file was not used.
-
-The training script and notebook share the same implementation. For the tested Windows CUDA environment, install dependencies and run:
-
-```powershell
+git clone https://github.com/tgorkemsas/CIF425-210129051.git
+Set-Location CIF425-210129051
 py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install "torch==2.15.0+cpu" --index-url https://download.pytorch.org/whl/cpu
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pip install "torch==2.15.0+cu132" --index-url https://download.pytorch.org/whl/cu132
-.\.venv\Scripts\python.exe src\train_model.py
-.\.venv\Scripts\python.exe -m pytest -q
 ```
 
-The notebook at `notebooks/cp3_training.ipynb` is prepared for a Colab GPU runtime. It installs Transformers and scikit-learn without replacing Colab's preinstalled PyTorch; if CP2 split files are absent, it runs the CP2 pipeline first. The script also checks for identical utterances across splits and stops on leakage. Model weights are written locally to the gitignored `models/distilberturk-best/`; metrics, predictions, reports, configuration, history, and plots are written to `results/`. The full checkpoint is not committed.
+Activate the environment if you want to use the shorter commands below.
 
-## Repository structure
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 
-- `data/`: raw and prepared datasets, sample, and preparation documentation
-- `src/`: data acquisition and preparation code
-- `tests/`: preprocessing and leakage tests
-- `results/`: calculated data statistics, distributions, and visualizations
-- `notebooks/`: CP3 training notebook
-- `app/`: future Streamlit application
-- `report/`: final written report
+If PowerShell blocks activation, invoke `.\.venv\Scripts\python.exe` directly. The dependency file deliberately leaves PyTorch installation separate so a Colab CUDA runtime can keep its preinstalled build.
 
-## Sources and licenses
+On Linux or macOS, create the environment with `python3.13 -m venv .venv`, activate it with `source .venv/bin/activate` and choose the CPU installation command for your platform. Then run `python -m pip install -r requirements.txt`. [PyTorch installation guide](https://pytorch.org/get-started/locally/)
 
-- [Amazon MASSIVE 1.1](https://huggingface.co/datasets/AmazonScience/massive), Turkish (`tr-TR`) — CC BY 4.0
-- [DistilBERTurk](https://huggingface.co/dbmdz/distilbert-base-turkish-cased) — CP3 fine-tuning checkpoint
+## Model files and publication
 
-## Timeline
+The fine-tuned checkpoint is stored outside Git in `models/distilberturk-best/`. The local checkpoint contains `config.json`, `model.safetensors`, `tokenizer_config.json` and `tokenizer.json`.
 
-- [x] CP1: proposal and repository structure — 2026-11-27
-- [x] CP2: data preparation and statistics — 2026-12-04
-- [x] CP3: initial trained model and evaluation — 2026-12-09
-- [ ] Final: application, external evaluation, report — 2026-12-18
+The published checkpoint is available at [Hugging Face](https://huggingface.co/tgorkemsas/turkish-smart-home-light-distilberturk/tree/c01d3890c15ef0a8110b43e25e4b7de04e993851). `model_hub.json` pins that revision and records SHA-256 hashes for all four files.
 
-## AI assistance and third-party credits
+From a clean checkout, download and verify the published files using the command below. The app can also load the pinned Hub revision directly when the local directory is absent.
 
-Planning, code drafting, Turkish external-test candidate drafting, and documentation support: OpenAI ChatGPT. Amazon MASSIVE dataset is attributed to its authors and licensed CC BY 4.0. The student is responsible for reviewing and understanding the project materials.
+```powershell
+python -m src.download_model
+```
+
+The model card is in [report/model_card.md](report/model_card.md).
+
+## Run the application
+
+Start Streamlit from the repository root. The app downloads the pinned public checkpoint on first inference if the local copy is absent. Running the application does not require model training or a Hugging Face account.
+
+```powershell
+python -m streamlit run app/app.py
+```
+
+The panel shows the virtual light, stored brightness, command input, four probabilities and session history. Reset restores OFF and 60% brightness. On and off preserve the stored brightness. Dim and up change it by 20 percentage points while the light is on, bounded to 10–100%. Adjustments while off leave it off.
+
+## Data and evaluation
+
+[Amazon MASSIVE 1.1](https://huggingface.co/datasets/AmazonScience/massive) is licensed under CC BY 4.0. The pipeline uses `tr-TR` at revision `bdbbb020e3ac75ee686f5187495995efb8d5a3b4`. It preserves official partitions, removes conflicting and duplicate normalized text, and retains Turkish casing and characters. The prepared counts are 265 train, 40 validation and 70 test. [Data documentation](data/README.md) describes the source and cleaning counts.
+
+```powershell
+python src/data_preparation.py
+python -m src.evaluate official --output-dir "$env:TEMP\cif425-evaluation"
+python -m pytest -q
+```
+
+The official evaluator uses the saved model and fits the TF-IDF and logistic regression baseline on train only. The command above sends fresh evaluation outputs to a temporary folder. The official test has three lighton examples. See the [classification report](results/classification_report.csv), [confusion matrix](results/confusion_matrix.png) and [final report](report/report.md).
+
+## Training reproduction
+
+The existing CP3 checkpoint was selected at epoch 8 after a 10-epoch run. Training took 27.96 seconds on an RTX 3050 Ti Laptop GPU, excluding download and final evaluation. The seed was 425, learning rate 2e-5, batch size 8, maximum length 64, weight decay 0.01 and patience 3. Training uses class weights from train only and selects by validation macro F1.
+
+For reproduction, use a separate working copy because training writes checkpoint and result files. Install a suitable PyTorch build for that environment. The tested Windows CUDA build was `torch==2.15.0+cu132` from the PyTorch CUDA 13.2 index. The [Colab notebook](notebooks/cp3_training.ipynb) preserves the runtime PyTorch installation.
+
+```powershell
+python -m pip install "torch==2.15.0+cu132" --index-url https://download.pytorch.org/whl/cu132
+python src/train_model.py
+```
+
+## External evaluation
+
+The user-guided external test consists of 40 Turkish smart home commands based on the project owner's everyday speaking habits. The project owner determined the preferred vocabulary, sentence patterns, and command structures. Each command was individually reviewed, retained or revised according to the owner's natural language preferences, and approved before evaluation.
+
+### Human-reviewed synthetic test
+
+The project owner approved all 80 AI-assisted Turkish commands and their intent labels before prediction. Each class has 20 examples. The five near pairs identified in the audit were deliberately retained. The [frozen CSV](data/external_test/natural_turkish_candidates.csv) and [freeze manifest](data/external_test/synthetic_external_manifest.json) preserve the approved data and its SHA-256.
+
+| Test set | Classifier | Accuracy | Macro precision | Macro recall | Macro F1 |
+|---|---|---:|---:|---:|---:|
+| Official MASSIVE (70) | DistilBERTurk | 0.8286 | 0.7305 | 0.7703 | 0.7333 |
+| Official MASSIVE (70) | TF-IDF + logistic regression | 0.7857 | 0.7155 | 0.7352 | 0.7193 |
+| Synthetic external (80) | DistilBERTurk | 0.8250 | 0.8280 | 0.8250 | 0.8164 |
+| Synthetic external (80) | TF-IDF + logistic regression | 0.7125 | 0.7984 | 0.7125 | 0.6896 |
+| User-Guided External Test (40) | DistilBERTurk | 0.9500 | 0.9523 | 0.9500 | 0.9499 |
+| User-Guided External Test (40) | TF-IDF + logistic regression | 0.9750 | 0.9773 | 0.9750 | 0.9749 |
+
+On the synthetic set, DistilBERTurk scored 82.50% accuracy versus 71.25% for the baseline, an advantage of 11.25 percentage points in accuracy and 12.68 points in macro F1. Its official test accuracy was 82.86%. Synthetic recall was 55% for lighton, 100% for lightoff, 90% for lightdim and 85% for lightup. Nine of the 14 synthetic errors came from the lighton class, which has 17 examples in training. The official and synthetic sets differ in class distribution and wording source. Training imbalance and possible MASSIVE label mismatches (records 288, 1993, 286 and 5047) could be related to the observed errors. [Error analysis](report/report.md#6-evaluation-and-error-analysis) · [Synthetic metrics](results/external_synthetic_test_metrics.json) · [Model errors](results/external_synthetic_test_misclassified_examples.csv) · [Baseline errors](results/external_synthetic_test_baseline_misclassified_examples.csv)
+
+Run the frozen evaluation with the saved CP3 model on CPU. The baseline is fitted on CP2 train only.
+
+```powershell
+python -m src.evaluate external --csv data/external_test/natural_turkish_candidates.csv --manifest data/external_test/synthetic_external_manifest.json --output-dir "$env:TEMP\cif425-evaluation"
+```
+
+### User-Guided External Test results
+
+The project's saved DistilBERTurk checkpoint correctly classified 38 of 40 commands on CPU. The baseline, fitted on CP2 train, classified 39 correctly. Both got all Light ON and Light OFF commands right. DistilBERTurk predicted ON for one DIM command and DIM for one UP command. The baseline's only error was a DIM command predicted as UP. [Metrics and confusion matrices](results/external_user_guided_test_metrics.json) · [Model errors](results/external_user_guided_test_misclassified_examples.csv) · [Baseline errors](results/external_user_guided_test_baseline_misclassified_examples.csv)
+
+### Independent human-written test
+
+Independent commands have not been collected. Follow the [collection guide](data/external_test/collection_guide.md) and use a separate CSV and manifest. The evaluator records independent results under a separate prefix.
+
+```powershell
+python -m src.evaluate freeze --csv data/external_test/private/independent.csv --manifest data/external_test/private/independent.json --kind independent --collection-note "Describe the actual collection and review method"
+python -m src.evaluate external --csv data/external_test/private/independent.csv --manifest data/external_test/private/independent.json --output-dir data/external_test/private/results
+```
+
+The evaluator rejects changed files and exact normalized overlap with prepared MASSIVE data.
+
+## Limitations and ethics
+
+The classifier always selects one of four intents, so it cannot reliably reject unrelated commands. The softmax scores do not provide calibrated confidence. The app operates a simulation and does not communicate with physical IoT devices. Commands entered in the panel appear in session history. The independent collection guide asks participants to avoid including personal information in commands.
+
+The User-Guided External Test reflects a single user's speech habits. Its high scores provide evidence for those commands and cannot be generalized to all Turkish-speaking users.
+
+## Verification and submission
+
+The unit tests run without a GPU or network. The optional Edge browser smoke check starts the real app, exercises light transitions and saves a screenshot. It requires Playwright and the installed Edge executable.
+
+The final Windows audit used a clean CPU environment. It installed `requirements.txt`, passed `pip check`, downloaded the four published model files anonymously and verified their hashes. It also prepared MASSIVE, reproduced the official and synthetic metrics, passed all 26 tests and checked Streamlit's health endpoint. The Edge check covered all four intents, the brightness limits, empty input, history and reset. The [CPU smoke results](results/cpu_inference_smoke.json) contain four actual predictions.
+
+```powershell
+python tests/smoke_inference.py
+```
+
+```powershell
+python -m pip install playwright==1.66.0
+python tests/browser_smoke.py --screenshots "$env:TEMP\cif425-browser"
+```
+
+The GitHub API check on 18 December 2026 confirmed the repository was private and `cagataytulu`, its only collaborator apart from the owner, had write access. Keep raw data, processed data, virtual environments, caches, tokens and model weights out of Git.
+
+## Sources and credits
+
+The [DistilBERTurk base model](https://huggingface.co/dbmdz/distilbert-base-turkish-cased) is distributed under MIT. Amazon Science and the MASSIVE authors provide the dataset under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project uses Hugging Face Transformers, PyTorch, scikit-learn and Streamlit.
+
+The project was developed under the student's direction, including problem selection, scope definition, dataset and model selection, application design, and evaluation decisions. ChatGPT was used as an assistant for technical discussions, planning, synthetic test data drafting, and documentation. Codex was used as a coding assistant for implementation, testing, debugging, and technical verification. The student reviewed the generated outputs, made project-specific decisions, and approved the final implementation and evaluation results.

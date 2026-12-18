@@ -1,0 +1,13 @@
+﻿example_id,utt,intent,predicted_intent,confidence,correct
+286,mutfaktaki ışıkları yükselt,iot_hue_lighton,iot_hue_lightup,0.981949508190155,False
+468,ışıkları loşa çevir,iot_hue_lightdim,iot_hue_lightup,0.9270164370536804,False
+665,ışıkları kısar mısın,iot_hue_lightdim,iot_hue_lightup,0.8797794580459595,False
+2160,şimdi uyuyacağım,iot_hue_lightoff,iot_hue_lighton,0.592785120010376,False
+2234,göremiyorum ışıkları aç,iot_hue_lightup,iot_hue_lighton,0.7605734467506409,False
+2263,bana mat renk göster,iot_hue_lightdim,iot_hue_lightup,0.9636591672897339,False
+2264,çalışma odası için açık renk,iot_hue_lightup,iot_hue_lighton,0.3646354377269745,False
+3378,mutfakta ışık olmasın,iot_hue_lightoff,iot_hue_lightdim,0.4135065972805023,False
+3386,ışıkları orta seviyeye indir,iot_hue_lightoff,iot_hue_lightdim,0.9549447298049927,False
+5047,alexa evdeki ışıkları kapat lütfen,iot_hue_lightdim,iot_hue_lightoff,0.6579702496528625,False
+5501,lütfen bütün ışıkları aç,iot_hue_lightup,iot_hue_lighton,0.9183615446090698,False
+5988,ışıkları daha düşük ayarlara ayarla lütfen,iot_hue_lightdim,iot_hue_lightup,0.9799473285675049,False

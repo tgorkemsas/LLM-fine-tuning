@@ -24,7 +24,7 @@ from src.data_preparation import ROOT, SPLITS, TARGET_INTENTS, normalize_utteran
 
 
 MODEL_ID = "dbmdz/distilbert-base-turkish-cased"
-MODEL_REVISION = "main"  # resolved to a commit SHA before tokenizer/model load
+MODEL_REVISION = "8ecd4d034c2612d4c5940795b4f2552a9f3543d6"  # CP3 pretrained source
 DEFAULT_OUTPUT_DIR = ROOT / "models" / "distilberturk-best"
 RESULTS_DIR = ROOT / "results"
 LABEL2ID = {label: index for index, label in enumerate(TARGET_INTENTS)}

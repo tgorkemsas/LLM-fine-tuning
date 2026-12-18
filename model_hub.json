@@ -1,0 +1,10 @@
+{
+  "repo_id": "tgorkemsas/turkish-smart-home-light-distilberturk",
+  "revision": "c01d3890c15ef0a8110b43e25e4b7de04e993851",
+  "sha256": {
+    "config.json": "5f8c12b72dda573fbe9e6bda62b0c2ea4256f44efa8aad502f835bddb87ea06e",
+    "model.safetensors": "13a697dfbe6659db66a4135d74c1d2460c08b9606623eaba697009b24fb185d9",
+    "tokenizer_config.json": "d50873edfa649e9950fbfb196da01d0b2b4470a25e2ac711cf5c7022761b0a04",
+    "tokenizer.json": "99cae2a27ddda0c72c61479ec859e2c38d4a420fcc85170aeae08725ca697b82"
+  }
+}

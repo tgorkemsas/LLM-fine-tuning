@@ -1,0 +1,41 @@
+candidate_id,intent,utt,source,review_status
+UG-ON-01,iot_hue_lighton,Salonun ışıklarını aç.,user_guided_ai_assisted,human_verified
+UG-ON-02,iot_hue_lighton,Yatak odasının ışığını aç.,user_guided_ai_assisted,human_verified
+UG-ON-03,iot_hue_lighton,Eve geldim ışıkları aç.,user_guided_ai_assisted,human_verified
+UG-ON-04,iot_hue_lighton,Mutfağın ışığını aç.,user_guided_ai_assisted,human_verified
+UG-ON-05,iot_hue_lighton,Gece lambasını aç.,user_guided_ai_assisted,human_verified
+UG-ON-06,iot_hue_lighton,Koridor ışığını aç.,user_guided_ai_assisted,human_verified
+UG-ON-07,iot_hue_lighton,Banyo ışığını aç.,user_guided_ai_assisted,human_verified
+UG-ON-08,iot_hue_lighton,Balkon ışığını aç.,user_guided_ai_assisted,human_verified
+UG-ON-09,iot_hue_lighton,Mutfaktaki ışıkları aç.,user_guided_ai_assisted,human_verified
+UG-ON-10,iot_hue_lighton,Evdeki tüm ışıkları aç.,user_guided_ai_assisted,human_verified
+UG-OFF-01,iot_hue_lightoff,Bütün ışıkları kapat.,user_guided_ai_assisted,human_verified
+UG-OFF-02,iot_hue_lightoff,Uykum geldi ışıkları kapat.,user_guided_ai_assisted,human_verified
+UG-OFF-03,iot_hue_lightoff,Salondaki ışığı kapat.,user_guided_ai_assisted,human_verified
+UG-OFF-04,iot_hue_lightoff,"Evden çıkıyorum, tüm ışıkları kapat.",user_guided_ai_assisted,human_verified
+UG-OFF-05,iot_hue_lightoff,Gece lambasını kapat.,user_guided_ai_assisted,human_verified
+UG-OFF-06,iot_hue_lightoff,Koridor ışığını kapat.,user_guided_ai_assisted,human_verified
+UG-OFF-07,iot_hue_lightoff,Banyo ışığını kapat.,user_guided_ai_assisted,human_verified
+UG-OFF-08,iot_hue_lightoff,Balkondaki lambayı kapat.,user_guided_ai_assisted,human_verified
+UG-OFF-09,iot_hue_lightoff,Yatak odasındaki lambayı kapat.,user_guided_ai_assisted,human_verified
+UG-OFF-10,iot_hue_lightoff,Salon ışıklarını kapat.,user_guided_ai_assisted,human_verified
+UG-DIM-01,iot_hue_lightdim,Salonun ışığını biraz kıs.,user_guided_ai_assisted,human_verified
+UG-DIM-02,iot_hue_lightdim,"Işık çok parlak, biraz azalt.",user_guided_ai_assisted,human_verified
+UG-DIM-03,iot_hue_lightdim,"Film izleyeceğim, ışıkların parlaklığını düşür.",user_guided_ai_assisted,human_verified
+UG-DIM-04,iot_hue_lightdim,"Işık gözümü alıyor, biraz parlaklığını düşür.",user_guided_ai_assisted,human_verified
+UG-DIM-05,iot_hue_lightdim,Işıklar biraz daha loş olsun.,user_guided_ai_assisted,human_verified
+UG-DIM-06,iot_hue_lightdim,Lambanın parlaklığını biraz azalt.,user_guided_ai_assisted,human_verified
+UG-DIM-07,iot_hue_lightdim,Yatak odası lambasının parlaklığını azalt.,user_guided_ai_assisted,human_verified
+UG-DIM-08,iot_hue_lightdim,"Lamba gözümü alıyor, parlaklığını azalt.",user_guided_ai_assisted,human_verified
+UG-DIM-09,iot_hue_lightdim,Salon lambasının parlaklığını azalt.,user_guided_ai_assisted,human_verified
+UG-DIM-10,iot_hue_lightdim,Gece lambasının parlaklığını düşür.,user_guided_ai_assisted,human_verified
+UG-UP-01,iot_hue_lightup,Parlaklığı biraz artır.,user_guided_ai_assisted,human_verified
+UG-UP-02,iot_hue_lightup,Salonu biraz daha aydınlık yap.,user_guided_ai_assisted,human_verified
+UG-UP-03,iot_hue_lightup,Lambanın parlaklığını arttır.,user_guided_ai_assisted,human_verified
+UG-UP-04,iot_hue_lightup,"Net göremiyorum, parlaklığı arttır.",user_guided_ai_assisted,human_verified
+UG-UP-05,iot_hue_lightup,Ders çalışacağım parlaklığı artır.,user_guided_ai_assisted,human_verified
+UG-UP-06,iot_hue_lightup,Lambanın parlaklığını biraz arttır.,user_guided_ai_assisted,human_verified
+UG-UP-07,iot_hue_lightup,Mutfak lambasının parlaklığını arttır.,user_guided_ai_assisted,human_verified
+UG-UP-08,iot_hue_lightup,Yatak odası lambasının parlaklığını arttır.,user_guided_ai_assisted,human_verified
+UG-UP-09,iot_hue_lightup,Salon lambasının parlaklığını arttır.,user_guided_ai_assisted,human_verified
+UG-UP-10,iot_hue_lightup,Lambanın parlaklığını en yüksek seviyeye çıkar.,user_guided_ai_assisted,human_verified

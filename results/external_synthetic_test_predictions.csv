@@ -1,0 +1,81 @@
+﻿example_id,utt,intent,predicted_intent,confidence,correct
+TR-ON-001,Karanlık oldu lambayı açsana.,iot_hue_lighton,iot_hue_lighton,0.860399067401886,True
+TR-ON-002,Lambayı yakar mısın?,iot_hue_lighton,iot_hue_lighton,0.5568328499794006,True
+TR-ON-003,Çok karanlık oldu ışığı aç.,iot_hue_lighton,iot_hue_lighton,0.8577843904495239,True
+TR-ON-004,Salonun ışığını açsana.,iot_hue_lighton,iot_hue_lighton,0.8119391202926636,True
+TR-ON-005,Karanlıkta kaldım ışığı yak.,iot_hue_lighton,iot_hue_lightup,0.8785882592201233,False
+TR-ON-006,Geldim ışığı aç.,iot_hue_lighton,iot_hue_lighton,0.690028190612793,True
+TR-ON-007,Hava karardı lambayı yak.,iot_hue_lighton,iot_hue_lightup,0.49951934814453125,False
+TR-ON-008,Odanın ışığını açar mısın?,iot_hue_lighton,iot_hue_lightoff,0.5464143753051758,False
+TR-ON-009,Lambayı yakabilir misin?,iot_hue_lighton,iot_hue_lighton,0.49628064036369324,True
+TR-ON-010,Şu ışığı yakıver.,iot_hue_lighton,iot_hue_lightup,0.4770052134990692,False
+TR-ON-011,Mutfaktaki lambayı aç.,iot_hue_lighton,iot_hue_lighton,0.8924834132194519,True
+TR-ON-012,Lamba kapalı açsana.,iot_hue_lighton,iot_hue_lightoff,0.7815958261489868,False
+TR-ON-013,Hiçbir şey göremiyorum ışığı aç.,iot_hue_lighton,iot_hue_lighton,0.8143131732940674,True
+TR-ON-014,Koridorun ışığını yak.,iot_hue_lighton,iot_hue_lightup,0.7120132446289062,False
+TR-ON-015,Kalktım lambayı aç.,iot_hue_lighton,iot_hue_lighton,0.8641393780708313,True
+TR-ON-016,Ders çalışacağım ışığı yak.,iot_hue_lighton,iot_hue_lightup,0.8079097867012024,False
+TR-ON-017,Işıkları açalım artık.,iot_hue_lighton,iot_hue_lighton,0.8127458095550537,True
+TR-ON-018,Lambayı da aç lütfen.,iot_hue_lighton,iot_hue_lighton,0.8591809272766113,True
+TR-ON-019,Perdeleri kapattım ışığı aç.,iot_hue_lighton,iot_hue_lightoff,0.53440260887146,False
+TR-ON-020,Yemek yiyeceğiz ışığı yak.,iot_hue_lighton,iot_hue_lightup,0.9139105677604675,False
+TR-OFF-001,Işık yanmasın artık kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9811542630195618,True
+TR-OFF-002,Uykum geldi lambayı kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9791943430900574,True
+TR-OFF-003,Yatacağım ışığı söndür.,iot_hue_lightoff,iot_hue_lightoff,0.9754589796066284,True
+TR-OFF-004,Yatağa geçtim lambayı kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9797040224075317,True
+TR-OFF-005,Evden çıkıyorum ışığı kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9786388278007507,True
+TR-OFF-006,Işık açık kalmış kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9787768721580505,True
+TR-OFF-007,Işığı söndürür müsün?,iot_hue_lightoff,iot_hue_lightoff,0.5886313915252686,True
+TR-OFF-008,Hadi ışığı kapatalım.,iot_hue_lightoff,iot_hue_lightoff,0.9832134246826172,True
+TR-OFF-009,Lambayı açık unutmuşum kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9671630859375,True
+TR-OFF-010,Artık ışığı kapatabilirsin.,iot_hue_lightoff,iot_hue_lightoff,0.9839051365852356,True
+TR-OFF-011,Salonun ışığını söndür.,iot_hue_lightoff,iot_hue_lightoff,0.975098192691803,True
+TR-OFF-012,Sabah oldu ışığı kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9828106164932251,True
+TR-OFF-013,Şu lambayı kapatıver.,iot_hue_lightoff,iot_hue_lightoff,0.9751549959182739,True
+TR-OFF-014,Boşuna yanmasın ışığı kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9817324280738831,True
+TR-OFF-015,Işığa gerek kalmadı söndür.,iot_hue_lightoff,iot_hue_lightoff,0.6838162541389465,True
+TR-OFF-016,Lambayı da kapat lütfen.,iot_hue_lightoff,iot_hue_lightoff,0.9787949919700623,True
+TR-OFF-017,Işığı kapat da uyuyayım.,iot_hue_lightoff,iot_hue_lightoff,0.9241957664489746,True
+TR-OFF-018,Odadan çıktım ışığı söndür.,iot_hue_lightoff,iot_hue_lightoff,0.9758695960044861,True
+TR-OFF-019,Mutfakta ışık yanıyor kapatır mısın?,iot_hue_lightoff,iot_hue_lightoff,0.9795709848403931,True
+TR-OFF-020,Güneş çıktı lambayı kapat.,iot_hue_lightoff,iot_hue_lightoff,0.9832073450088501,True
+TR-DIM-001,Işığı biraz kıs.,iot_hue_lightdim,iot_hue_lightdim,0.9402667880058289,True
+TR-DIM-002,Parlaklığı biraz azaltsana.,iot_hue_lightdim,iot_hue_lightdim,0.9403994679450989,True
+TR-DIM-003,Çok parlak olmuş biraz kıs.,iot_hue_lightdim,iot_hue_lightdim,0.94952791929245,True
+TR-DIM-004,Gözümü alıyor ışığı kıs.,iot_hue_lightdim,iot_hue_lightdim,0.8735273480415344,True
+TR-DIM-005,Işık biraz daha loş olsun.,iot_hue_lightdim,iot_hue_lightdim,0.8581576943397522,True
+TR-DIM-006,Film açacağım ışığı kıs.,iot_hue_lightdim,iot_hue_lighton,0.4952050447463989,False
+TR-DIM-007,Işığı bir tık kısar mısın?,iot_hue_lightdim,iot_hue_lighton,0.3695068061351776,False
+TR-DIM-008,Bu kadar parlak olmasın.,iot_hue_lightdim,iot_hue_lightdim,0.7765931487083435,True
+TR-DIM-009,Lambayı azıcık kıs.,iot_hue_lightdim,iot_hue_lightdim,0.9343308210372925,True
+TR-DIM-010,Parlaklığı biraz düşür.,iot_hue_lightdim,iot_hue_lightdim,0.9529948830604553,True
+TR-DIM-011,Işık çok fazla geliyor biraz kıs.,iot_hue_lightdim,iot_hue_lightdim,0.93699711561203,True
+TR-DIM-012,Şu ışığı biraz kıssana.,iot_hue_lightdim,iot_hue_lightdim,0.9246357679367065,True
+TR-DIM-013,Loş ışıkta oturalım lambayı kıs.,iot_hue_lightdim,iot_hue_lightdim,0.695676863193512,True
+TR-DIM-014,Parlaklığı biraz daha azalt.,iot_hue_lightdim,iot_hue_lightdim,0.9320752024650574,True
+TR-DIM-015,Işığı iyice kıs.,iot_hue_lightdim,iot_hue_lightdim,0.9204987287521362,True
+TR-DIM-016,Başım ağrıyor ışığı biraz kıs.,iot_hue_lightdim,iot_hue_lightdim,0.8662438988685608,True
+TR-DIM-017,Lamba çok parlak biraz kısabilir misin?,iot_hue_lightdim,iot_hue_lightdim,0.7833632826805115,True
+TR-DIM-018,Işığı kapatma sadece kıs.,iot_hue_lightdim,iot_hue_lightdim,0.8433594703674316,True
+TR-DIM-019,Uyumadan önce ışığı biraz kısalım.,iot_hue_lightdim,iot_hue_lightdim,0.4769487977027893,True
+TR-DIM-020,Işıkları fazla açmışsın biraz kıs.,iot_hue_lightdim,iot_hue_lightdim,0.602398693561554,True
+TR-UP-001,Parlaklığı azıcık artır.,iot_hue_lightup,iot_hue_lightup,0.9827193021774292,True
+TR-UP-002,Işığın parlaklığını biraz artır.,iot_hue_lightup,iot_hue_lightup,0.983537495136261,True
+TR-UP-003,Çok loş oldu parlaklığı artır.,iot_hue_lightup,iot_hue_lightup,0.9649838805198669,True
+TR-UP-004,Bir tık daha parlak olsun.,iot_hue_lightup,iot_hue_lightup,0.6197882890701294,True
+TR-UP-005,Parlaklığı yükselt.,iot_hue_lightup,iot_hue_lightup,0.9844845533370972,True
+TR-UP-006,Kitap okuyacağım parlaklığı artır.,iot_hue_lightup,iot_hue_lightup,0.9817339181900024,True
+TR-UP-007,Parlaklığı biraz daha artır.,iot_hue_lightup,iot_hue_lightup,0.9836946725845337,True
+TR-UP-008,Lamba çok loş biraz daha parlak olsun.,iot_hue_lightup,iot_hue_lightdim,0.9327957630157471,False
+TR-UP-009,Işık çok az geliyor parlaklığı artır.,iot_hue_lightup,iot_hue_lightup,0.7352412343025208,True
+TR-UP-010,Lamba biraz daha parlak olsun.,iot_hue_lightup,iot_hue_lightdim,0.8800961375236511,False
+TR-UP-011,Parlaklığı bir tık artırır mısın?,iot_hue_lightup,iot_hue_lightup,0.9272719025611877,True
+TR-UP-012,Işık çok kısık kalmış parlaklığı artır.,iot_hue_lightup,iot_hue_lightup,0.5631453990936279,True
+TR-UP-013,Işık açık ama çok loş parlaklığı artır.,iot_hue_lightup,iot_hue_lightup,0.8490670323371887,True
+TR-UP-014,Ders çalışacağım parlaklığı yükselt.,iot_hue_lightup,iot_hue_lightup,0.9804275631904602,True
+TR-UP-015,Bu parlaklık yetmiyor biraz artır.,iot_hue_lightup,iot_hue_lightup,0.9825240969657898,True
+TR-UP-016,Lambanın parlaklığını yükselt.,iot_hue_lightup,iot_hue_lightup,0.9841364622116089,True
+TR-UP-017,Azıcık daha parlak yapar mısın?,iot_hue_lightup,iot_hue_lightup,0.7704746723175049,True
+TR-UP-018,Parlaklığı biraz daha artırsana.,iot_hue_lightup,iot_hue_lightup,0.9817140102386475,True
+TR-UP-019,Yazıları okuyamıyorum parlaklığı artır.,iot_hue_lightup,iot_hue_lightup,0.9729437232017517,True
+TR-UP-020,Işık açık ama çok loş parlaklığı yükselt.,iot_hue_lightup,iot_hue_lightdim,0.6499807834625244,False

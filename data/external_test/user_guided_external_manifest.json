@@ -1,0 +1,12 @@
+{
+  "kind": "user_guided",
+  "sha256": "835d44af7629a64084fa1821938a3f050e4a4174b0301e1e2e8f8612d5fbe6b8",
+  "rows": 40,
+  "class_counts": {
+    "iot_hue_lighton": 10,
+    "iot_hue_lightoff": 10,
+    "iot_hue_lightdim": 10,
+    "iot_hue_lightup": 10
+  },
+  "collection_note": "User-Guided External Test. The project owner approved 40 AI-assisted Turkish commands based on their own speech habits. Before any predictions, the owner approved replacements for UG-DIM-02, UG-OFF-08 and UG-OFF-09 solely to remove normalized MASSIVE overlaps. No intent labels changed. The overlap audit lists the original and revised wording."
+}

@@ -1,0 +1,767 @@
+{
+  "dataset": "User-Guided External Test",
+  "csv": "data/external_test/user_guided_external_test.csv",
+  "sha256": "835d44af7629a64084fa1821938a3f050e4a4174b0301e1e2e8f8612d5fbe6b8",
+  "rows": 40,
+  "class_counts": {
+    "iot_hue_lighton": 10,
+    "iot_hue_lightoff": 10,
+    "iot_hue_lightdim": 10,
+    "iot_hue_lightup": 10
+  },
+  "source": "user_guided_ai_assisted",
+  "review_status": "human_verified",
+  "turkish_characters_observed": [
+    "ç",
+    "ö",
+    "ü",
+    "ğ",
+    "ı",
+    "ş"
+  ],
+  "massive_revision": "bdbbb020e3ac75ee686f5187495995efb8d5a3b4",
+  "massive_tr_tr_rows": {
+    "train": 11514,
+    "validation": 2033,
+    "test": 2974
+  },
+  "synthetic_reference_sha256": "fed7f6e9a0b685d4bd91389c5e927c117d56092f0c6d0a8c4a1de537884f01c1",
+  "synthetic_reference_rows": 80,
+  "method": "Literal equality, Unicode NFC and whitespace normalization, Turkish case folding with punctuation replaced by spaces, SequenceMatcher(autojunk=False) above or at threshold",
+  "near_threshold": 0.85,
+  "summary": {
+    "internal": {
+      "literal_exact": 0,
+      "nfc_whitespace_exact": 0,
+      "case_punctuation_variant": 0,
+      "near": 11,
+      "distinct_candidate_ids": [
+        "UG-DIM-06",
+        "UG-DIM-07",
+        "UG-DIM-09",
+        "UG-OFF-05",
+        "UG-OFF-06",
+        "UG-OFF-07",
+        "UG-ON-05",
+        "UG-ON-06",
+        "UG-ON-07",
+        "UG-UP-03",
+        "UG-UP-06",
+        "UG-UP-07",
+        "UG-UP-08",
+        "UG-UP-09"
+      ]
+    },
+    "synthetic": {
+      "literal_exact": 0,
+      "nfc_whitespace_exact": 0,
+      "case_punctuation_variant": 0,
+      "near": 5,
+      "distinct_candidate_ids": [
+        "UG-DIM-05",
+        "UG-OFF-04",
+        "UG-ON-06",
+        "UG-UP-01",
+        "UG-UP-05"
+      ]
+    },
+    "massive_train": {
+      "literal_exact": 0,
+      "nfc_whitespace_exact": 0,
+      "case_punctuation_variant": 0,
+      "near": 26,
+      "distinct_candidate_ids": [
+        "UG-OFF-01",
+        "UG-OFF-03",
+        "UG-OFF-07",
+        "UG-OFF-09",
+        "UG-OFF-10",
+        "UG-ON-02",
+        "UG-ON-04",
+        "UG-ON-06",
+        "UG-ON-08",
+        "UG-ON-09",
+        "UG-UP-08"
+      ]
+    },
+    "massive_validation": {
+      "literal_exact": 0,
+      "nfc_whitespace_exact": 0,
+      "case_punctuation_variant": 0,
+      "near": 3,
+      "distinct_candidate_ids": [
+        "UG-OFF-03",
+        "UG-OFF-09",
+        "UG-OFF-10"
+      ]
+    },
+    "massive_test": {
+      "literal_exact": 0,
+      "nfc_whitespace_exact": 0,
+      "case_punctuation_variant": 0,
+      "near": 8,
+      "distinct_candidate_ids": [
+        "UG-OFF-01",
+        "UG-OFF-07",
+        "UG-OFF-10",
+        "UG-ON-09"
+      ]
+    }
+  },
+  "blocking_candidate_ids": [],
+  "evaluation_started": false,
+  "matches": {
+    "internal": [
+      {
+        "candidate_id": "UG-ON-05",
+        "candidate_utt": "Gece lambasını aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "UG-OFF-05",
+        "comparison_utt": "Gece lambasını kapat.",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.864865,
+        "different_intent": true
+      },
+      {
+        "candidate_id": "UG-ON-06",
+        "candidate_utt": "Koridor ışığını aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "UG-OFF-06",
+        "comparison_utt": "Koridor ışığını kapat.",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.871795,
+        "different_intent": true
+      },
+      {
+        "candidate_id": "UG-ON-07",
+        "candidate_utt": "Banyo ışığını aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "UG-OFF-07",
+        "comparison_utt": "Banyo ışığını kapat.",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.857143,
+        "different_intent": true
+      },
+      {
+        "candidate_id": "UG-DIM-06",
+        "candidate_utt": "Lambanın parlaklığını biraz azalt.",
+        "candidate_intent": "iot_hue_lightdim",
+        "comparison_id": "UG-UP-06",
+        "comparison_utt": "Lambanın parlaklığını biraz arttır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.895522,
+        "different_intent": true
+      },
+      {
+        "candidate_id": "UG-DIM-07",
+        "candidate_utt": "Yatak odası lambasının parlaklığını azalt.",
+        "candidate_intent": "iot_hue_lightdim",
+        "comparison_id": "UG-UP-08",
+        "comparison_utt": "Yatak odası lambasının parlaklığını arttır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.915663,
+        "different_intent": true
+      },
+      {
+        "candidate_id": "UG-DIM-09",
+        "candidate_utt": "Salon lambasının parlaklığını azalt.",
+        "candidate_intent": "iot_hue_lightdim",
+        "comparison_id": "UG-UP-09",
+        "comparison_utt": "Salon lambasının parlaklığını arttır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.901408,
+        "different_intent": true
+      },
+      {
+        "candidate_id": "UG-UP-03",
+        "candidate_utt": "Lambanın parlaklığını arttır.",
+        "candidate_intent": "iot_hue_lightup",
+        "comparison_id": "UG-UP-06",
+        "comparison_utt": "Lambanın parlaklığını biraz arttır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.903226,
+        "different_intent": false
+      },
+      {
+        "candidate_id": "UG-UP-03",
+        "candidate_utt": "Lambanın parlaklığını arttır.",
+        "candidate_intent": "iot_hue_lightup",
+        "comparison_id": "UG-UP-07",
+        "comparison_utt": "Mutfak lambasının parlaklığını arttır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.861538,
+        "different_intent": false
+      },
+      {
+        "candidate_id": "UG-UP-03",
+        "candidate_utt": "Lambanın parlaklığını arttır.",
+        "candidate_intent": "iot_hue_lightup",
+        "comparison_id": "UG-UP-09",
+        "comparison_utt": "Salon lambasının parlaklığını arttır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.875,
+        "different_intent": false
+      },
+      {
+        "candidate_id": "UG-UP-07",
+        "candidate_utt": "Mutfak lambasının parlaklığını arttır.",
+        "candidate_intent": "iot_hue_lightup",
+        "comparison_id": "UG-UP-08",
+        "comparison_utt": "Yatak odası lambasının parlaklığını arttır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.860759,
+        "different_intent": false
+      },
+      {
+        "candidate_id": "UG-UP-07",
+        "candidate_utt": "Mutfak lambasının parlaklığını arttır.",
+        "candidate_intent": "iot_hue_lightup",
+        "comparison_id": "UG-UP-09",
+        "comparison_utt": "Salon lambasının parlaklığını arttır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.876712,
+        "different_intent": false
+      }
+    ],
+    "synthetic": [
+      {
+        "candidate_id": "UG-ON-06",
+        "candidate_utt": "Koridor ışığını aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "TR-ON-014",
+        "comparison_utt": "Koridorun ışığını yak.",
+        "comparison_intent": "iot_hue_lighton",
+        "kind": "near",
+        "score": 0.871795,
+        "different_intent": false
+      },
+      {
+        "candidate_id": "UG-OFF-04",
+        "candidate_utt": "Evden çıkıyorum, tüm ışıkları kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "TR-OFF-005",
+        "comparison_utt": "Evden çıkıyorum ışığı kapat.",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.852459,
+        "different_intent": false
+      },
+      {
+        "candidate_id": "UG-DIM-05",
+        "candidate_utt": "Işıklar biraz daha loş olsun.",
+        "candidate_intent": "iot_hue_lightdim",
+        "comparison_id": "TR-DIM-005",
+        "comparison_utt": "Işık biraz daha loş olsun.",
+        "comparison_intent": "iot_hue_lightdim",
+        "kind": "near",
+        "score": 0.943396,
+        "different_intent": false
+      },
+      {
+        "candidate_id": "UG-UP-01",
+        "candidate_utt": "Parlaklığı biraz artır.",
+        "candidate_intent": "iot_hue_lightup",
+        "comparison_id": "TR-UP-007",
+        "comparison_utt": "Parlaklığı biraz daha artır.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.897959,
+        "different_intent": false
+      },
+      {
+        "candidate_id": "UG-UP-05",
+        "candidate_utt": "Ders çalışacağım parlaklığı artır.",
+        "candidate_intent": "iot_hue_lightup",
+        "comparison_id": "TR-UP-014",
+        "comparison_utt": "Ders çalışacağım parlaklığı yükselt.",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.852941,
+        "different_intent": false
+      }
+    ],
+    "massive_train": [
+      {
+        "candidate_id": "UG-OFF-03",
+        "candidate_utt": "Salondaki ışığı kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "15",
+        "comparison_utt": "banyodaki ışığı kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.857143,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-07",
+        "candidate_utt": "Banyo ışığını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "15",
+        "comparison_utt": "banyodaki ışığı kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.85,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-09",
+        "candidate_utt": "Yatak odasındaki lambayı kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "18",
+        "comparison_utt": "yatak odasındaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.852459,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-ON-09",
+        "candidate_utt": "Mutfaktaki ışıkları aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "23",
+        "comparison_utt": "mutfaktaki ışıkları kıs",
+        "comparison_intent": "iot_hue_lightdim",
+        "kind": "near",
+        "score": 0.888889,
+        "different_intent": true,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-03",
+        "candidate_utt": "Salondaki ışığı kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "579",
+        "comparison_utt": "balkondaki ışığı kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.930233,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-09",
+        "candidate_utt": "Yatak odasındaki lambayı kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "872",
+        "comparison_utt": "yatak odasındaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.852459,
+        "different_intent": false,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-ON-02",
+        "candidate_utt": "Yatak odasının ışığını aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "874",
+        "comparison_utt": "yatak odasının ışığını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.90566,
+        "different_intent": true,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-01",
+        "candidate_utt": "Bütün ışıkları kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "978",
+        "comparison_utt": "lütfen ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.878049,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-ON-09",
+        "candidate_utt": "Mutfaktaki ışıkları aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "1154",
+        "comparison_utt": "mutfaktaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.893617,
+        "different_intent": true,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-09",
+        "candidate_utt": "Yatak odasındaki lambayı kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "1155",
+        "comparison_utt": "yatak odasındaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.852459,
+        "different_intent": false,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-ON-06",
+        "candidate_utt": "Koridor ışığını aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "1500",
+        "comparison_utt": "koridor ışıklarını aç",
+        "comparison_intent": "iot_hue_lighton",
+        "kind": "near",
+        "score": 0.871795,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-ON-08",
+        "candidate_utt": "Balkon ışığını aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "1898",
+        "comparison_utt": "balkon ışığını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.864865,
+        "different_intent": true,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-07",
+        "candidate_utt": "Banyo ışığını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "1898",
+        "comparison_utt": "balkon ışığını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.871795,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-01",
+        "candidate_utt": "Bütün ışıkları kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "2076",
+        "comparison_utt": "bütün ışıkları aç",
+        "comparison_intent": "iot_hue_lighton",
+        "kind": "near",
+        "score": 0.864865,
+        "different_intent": true,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-09",
+        "candidate_utt": "Yatak odasındaki lambayı kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "2945",
+        "comparison_utt": "oturma odasındaki lambayı kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.852459,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-ON-09",
+        "candidate_utt": "Mutfaktaki ışıkları aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "3154",
+        "comparison_utt": "mutfaktaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.893617,
+        "different_intent": true,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-ON-09",
+        "candidate_utt": "Mutfaktaki ışıkları aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "3509",
+        "comparison_utt": "mutfaktaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.893617,
+        "different_intent": true,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-07",
+        "candidate_utt": "Banyo ışığını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "3666",
+        "comparison_utt": "banyo ışıklarını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.878049,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-10",
+        "candidate_utt": "Salon ışıklarını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "3666",
+        "comparison_utt": "banyo ışıklarını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.863636,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-01",
+        "candidate_utt": "Bütün ışıkları kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "4316",
+        "comparison_utt": "tüm ışıkları kapa",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.864865,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-ON-04",
+        "candidate_utt": "Mutfağın ışığını aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "4596",
+        "comparison_utt": "mutfak ışığını aç",
+        "comparison_intent": "iot_wemo_on",
+        "kind": "near",
+        "score": 0.888889,
+        "different_intent": true,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-01",
+        "candidate_utt": "Bütün ışıkları kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "5096",
+        "comparison_utt": "bütün ışıkları aç",
+        "comparison_intent": "iot_hue_lighton",
+        "kind": "near",
+        "score": 0.864865,
+        "different_intent": true,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-ON-09",
+        "candidate_utt": "Mutfaktaki ışıkları aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "5244",
+        "comparison_utt": "mutfaktaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.893617,
+        "different_intent": true,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-01",
+        "candidate_utt": "Bütün ışıkları kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "5398",
+        "comparison_utt": "tüm ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.894737,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-UP-08",
+        "candidate_utt": "Yatak odası lambasının parlaklığını arttır.",
+        "candidate_intent": "iot_hue_lightup",
+        "comparison_id": "5572",
+        "comparison_utt": "yatak odası ışıklarının parlaklığını arttır",
+        "comparison_intent": "iot_hue_lightup",
+        "kind": "near",
+        "score": 0.894118,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-01",
+        "candidate_utt": "Bütün ışıkları kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "5730",
+        "comparison_utt": "lütfen ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.878049,
+        "different_intent": false,
+        "retained_in_cp2": false
+      }
+    ],
+    "massive_validation": [
+      {
+        "candidate_id": "UG-OFF-09",
+        "candidate_utt": "Yatak odasındaki lambayı kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "4796",
+        "comparison_utt": "yatak odasındaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.852459,
+        "different_intent": false,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-03",
+        "candidate_utt": "Salondaki ışığı kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "5202",
+        "comparison_utt": "salondaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.888889,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-OFF-10",
+        "candidate_utt": "Salon ışıklarını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "5202",
+        "comparison_utt": "salondaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.869565,
+        "different_intent": false,
+        "retained_in_cp2": true
+      }
+    ],
+    "massive_test": [
+      {
+        "candidate_id": "UG-OFF-07",
+        "candidate_utt": "Banyo ışığını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "427",
+        "comparison_utt": "banyo ışıklarını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.878049,
+        "different_intent": false,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-10",
+        "candidate_utt": "Salon ışıklarını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "427",
+        "comparison_utt": "banyo ışıklarını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.863636,
+        "different_intent": false,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-07",
+        "candidate_utt": "Banyo ışığını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "428",
+        "comparison_utt": "banyo ışıklarını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.878049,
+        "different_intent": false,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-10",
+        "candidate_utt": "Salon ışıklarını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "428",
+        "comparison_utt": "banyo ışıklarını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.863636,
+        "different_intent": false,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-10",
+        "candidate_utt": "Salon ışıklarını kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "651",
+        "comparison_utt": "oda ışıklarını kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.857143,
+        "different_intent": false,
+        "retained_in_cp2": true
+      },
+      {
+        "candidate_id": "UG-ON-09",
+        "candidate_utt": "Mutfaktaki ışıkları aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "2016",
+        "comparison_utt": "mutfaktaki ışıkları kıs",
+        "comparison_intent": "iot_hue_lightdim",
+        "kind": "near",
+        "score": 0.888889,
+        "different_intent": true,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-ON-09",
+        "candidate_utt": "Mutfaktaki ışıkları aç.",
+        "candidate_intent": "iot_hue_lighton",
+        "comparison_id": "4171",
+        "comparison_utt": "mutfaktaki ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.893617,
+        "different_intent": true,
+        "retained_in_cp2": false
+      },
+      {
+        "candidate_id": "UG-OFF-01",
+        "candidate_utt": "Bütün ışıkları kapat.",
+        "candidate_intent": "iot_hue_lightoff",
+        "comparison_id": "5584",
+        "comparison_utt": "lütfen ışıkları kapat",
+        "comparison_intent": "iot_hue_lightoff",
+        "kind": "near",
+        "score": 0.878049,
+        "different_intent": false,
+        "retained_in_cp2": false
+      }
+    ]
+  },
+  "pre_evaluation_revision": {
+    "reason": "The project owner approved three wording replacements solely to remove overlap, before any User-Guided External Test predictions.",
+    "previous_sha256": "b9d2cbaa190d55ebeae14c1e4024d593024c4794584f1cf2e03762be175d51c5",
+    "replacements": [
+      {
+        "candidate_id": "UG-DIM-02",
+        "before": "Parlaklığı düşür.",
+        "after": "Işık çok parlak, biraz azalt."
+      },
+      {
+        "candidate_id": "UG-OFF-08",
+        "before": "Balkon ışığını kapat.",
+        "after": "Balkondaki lambayı kapat."
+      },
+      {
+        "candidate_id": "UG-OFF-09",
+        "before": "Yatak odasının ışığını kapat.",
+        "after": "Yatak odasındaki lambayı kapat."
+      }
+    ]
+  },
+  "stage": "pre_evaluation"
+}

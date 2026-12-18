@@ -1,0 +1,272 @@
+{
+  "dataset_revision": "bdbbb020e3ac75ee686f5187495995efb8d5a3b4",
+  "candidate_audit": {
+    "dataset_type": "AI-assisted synthetic external test candidates",
+    "candidate_csv_sha256": "fed7f6e9a0b685d4bd91389c5e927c117d56092f0c6d0a8c4a1de537884f01c1",
+    "rows": 80,
+    "intent_counts": {
+      "iot_hue_lighton": 20,
+      "iot_hue_lightoff": 20,
+      "iot_hue_lightdim": 20,
+      "iot_hue_lightup": 20
+    },
+    "review_status_counts": {
+      "human_verified": 80
+    },
+    "flagged_rows": 14,
+    "similarity_threshold": 0.85,
+    "similarity_method": "SequenceMatcher on Turkish case-folded, punctuation-separated NFC text",
+    "raw_massive_turkish_rows_compared": {
+      "train": 11514,
+      "validation": 2033,
+      "test": 2974
+    },
+    "prepared_cp2_rows_checked": {
+      "train": 265,
+      "validation": 40,
+      "test": 70
+    },
+    "candidate_pairs": [
+      {
+        "first": "TR-ON-018",
+        "second": "TR-OFF-016",
+        "kind": "near",
+        "score": 0.883721,
+        "different_intent": true
+      },
+      {
+        "first": "TR-DIM-014",
+        "second": "TR-UP-007",
+        "kind": "near",
+        "score": 0.888889,
+        "different_intent": true
+      },
+      {
+        "first": "TR-UP-007",
+        "second": "TR-UP-018",
+        "kind": "near",
+        "score": 0.931034,
+        "different_intent": false
+      },
+      {
+        "first": "TR-UP-008",
+        "second": "TR-UP-010",
+        "kind": "near",
+        "score": 0.878788,
+        "different_intent": false
+      },
+      {
+        "first": "TR-UP-013",
+        "second": "TR-UP-020",
+        "kind": "near",
+        "score": 0.871795,
+        "different_intent": false
+      }
+    ],
+    "massive_pairs": []
+  },
+  "original_massive_test_records": [
+    {
+      "split": "test",
+      "source_id": "286",
+      "intent": "iot_hue_lighton",
+      "utt": "mutfaktaki ışıkları yükselt"
+    },
+    {
+      "split": "test",
+      "source_id": "5047",
+      "intent": "iot_hue_lightdim",
+      "utt": "alexa evdeki ışıkları kapat lütfen"
+    }
+  ],
+  "preprocessing_examples": {
+    "out_of_scope_removed": {
+      "split": "train",
+      "intent": "alarm_set",
+      "utt": "beni cuma günü sabah dokuzda uyandır"
+    },
+    "normalization_examples": [
+      {
+        "split": "train",
+        "before": "yatma vakti",
+        "after": "yatma vakti",
+        "changed": false
+      },
+      {
+        "split": "train",
+        "before": "uyku zamanı olly",
+        "after": "uyku zamanı olly",
+        "changed": false
+      },
+      {
+        "split": "train",
+        "before": "banyodaki ışığı kapat",
+        "after": "banyodaki ışığı kapat",
+        "changed": false
+      },
+      {
+        "split": "train",
+        "before": "olly holdeki ışığı kıs",
+        "after": "olly holdeki ışığı kıs",
+        "changed": false
+      },
+      {
+        "split": "train",
+        "before": "yatak odasındaki ışıkları kapat",
+        "after": "yatak odasındaki ışıkları kapat",
+        "changed": false
+      }
+    ],
+    "conflicting_labels_removed": [
+      {
+        "split": "train",
+        "intent": "iot_hue_lightup",
+        "utt": "ışıkları daha parlak yap"
+      },
+      {
+        "split": "train",
+        "intent": "iot_hue_lighton",
+        "utt": "ışıkları daha parlak yap"
+      }
+    ],
+    "same_split_duplicate": [
+      {
+        "split": "train",
+        "intent": "iot_hue_lightdim",
+        "utt": "parlaklığı azalt"
+      },
+      {
+        "split": "train",
+        "intent": "iot_hue_lightdim",
+        "utt": "parlaklığı azalt"
+      },
+      {
+        "split": "train",
+        "intent": "iot_hue_lightdim",
+        "utt": "parlaklığı azalt"
+      }
+    ],
+    "cross_split_duplicate": [
+      {
+        "split": "train",
+        "intent": "iot_hue_lightoff",
+        "utt": "yatak odasındaki ışıkları kapat"
+      },
+      {
+        "split": "train",
+        "intent": "iot_hue_lightoff",
+        "utt": "yatak odasındaki ışıkları kapat"
+      },
+      {
+        "split": "train",
+        "intent": "iot_hue_lightoff",
+        "utt": "yatak odasındaki ışıkları kapat"
+      },
+      {
+        "split": "validation",
+        "intent": "iot_hue_lightoff",
+        "utt": "yatak odasındaki ışıkları kapat"
+      }
+    ],
+    "seed_425_sample": [
+      {
+        "intent": "iot_hue_lighton",
+        "utt": "ışık başlasın"
+      },
+      {
+        "intent": "iot_hue_lighton",
+        "utt": "olly çok karanlık elimi bile göremiyorum"
+      },
+      {
+        "intent": "iot_hue_lighton",
+        "utt": "disko ışıklarını aç"
+      },
+      {
+        "intent": "iot_hue_lighton",
+        "utt": "köşe ışığını aç"
+      },
+      {
+        "intent": "iot_hue_lighton",
+        "utt": "alexa lütfen ışıkları aç"
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "utt": "banyomun ışıklarını kapatabilir misin lütfen"
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "utt": "lütfen veranda ışıklarımı kapat"
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "utt": "yatak odamdaki ışıkları kapat lütfen"
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "utt": "yatak odamın ışıklarını kapatabilir misin"
+      },
+      {
+        "intent": "iot_hue_lightoff",
+        "utt": "oda ışığını kapat"
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "utt": "lütfen tepe lambaları kıs"
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "utt": "ışıkların parlaklığını düşür"
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "utt": "bu ışıklar çok parlak lütfen onları alçalt"
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "utt": "odanın daha az parlak olmasını istiyorum"
+      },
+      {
+        "intent": "iot_hue_lightdim",
+        "utt": "odayı biraz karart"
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "utt": "biraz daha parlak teşekkürler"
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "utt": "ışığı biraz arttır lütfen"
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "utt": "ışıkları aydınlat"
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "utt": "ışık ekle"
+      },
+      {
+        "intent": "iot_hue_lightup",
+        "utt": "burada görmek zor ışığın parlaklığını arttır"
+      }
+    ],
+    "tokenization": {
+      "text": "yatma vakti",
+      "tokens": [
+        "[CLS]",
+        "yat",
+        "##ma",
+        "vakti",
+        "[SEP]"
+      ],
+      "input_ids": [
+        2,
+        2726,
+        1981,
+        11601,
+        3
+      ],
+      "note": "Unpadded display of training tokenization."
+    }
+  }
+}

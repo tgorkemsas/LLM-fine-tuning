@@ -1,0 +1,41 @@
+﻿example_id,utt,intent,predicted_intent,correct
+UG-ON-01,Salonun ışıklarını aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-02,Yatak odasının ışığını aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-03,Eve geldim ışıkları aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-04,Mutfağın ışığını aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-05,Gece lambasını aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-06,Koridor ışığını aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-07,Banyo ışığını aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-08,Balkon ışığını aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-09,Mutfaktaki ışıkları aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-ON-10,Evdeki tüm ışıkları aç.,iot_hue_lighton,iot_hue_lighton,True
+UG-OFF-01,Bütün ışıkları kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-02,Uykum geldi ışıkları kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-03,Salondaki ışığı kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-04,"Evden çıkıyorum, tüm ışıkları kapat.",iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-05,Gece lambasını kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-06,Koridor ışığını kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-07,Banyo ışığını kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-08,Balkondaki lambayı kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-09,Yatak odasındaki lambayı kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-OFF-10,Salon ışıklarını kapat.,iot_hue_lightoff,iot_hue_lightoff,True
+UG-DIM-01,Salonun ışığını biraz kıs.,iot_hue_lightdim,iot_hue_lightdim,True
+UG-DIM-02,"Işık çok parlak, biraz azalt.",iot_hue_lightdim,iot_hue_lightdim,True
+UG-DIM-03,"Film izleyeceğim, ışıkların parlaklığını düşür.",iot_hue_lightdim,iot_hue_lightdim,True
+UG-DIM-04,"Işık gözümü alıyor, biraz parlaklığını düşür.",iot_hue_lightdim,iot_hue_lightdim,True
+UG-DIM-05,Işıklar biraz daha loş olsun.,iot_hue_lightdim,iot_hue_lightup,False
+UG-DIM-06,Lambanın parlaklığını biraz azalt.,iot_hue_lightdim,iot_hue_lightdim,True
+UG-DIM-07,Yatak odası lambasının parlaklığını azalt.,iot_hue_lightdim,iot_hue_lightdim,True
+UG-DIM-08,"Lamba gözümü alıyor, parlaklığını azalt.",iot_hue_lightdim,iot_hue_lightdim,True
+UG-DIM-09,Salon lambasının parlaklığını azalt.,iot_hue_lightdim,iot_hue_lightdim,True
+UG-DIM-10,Gece lambasının parlaklığını düşür.,iot_hue_lightdim,iot_hue_lightdim,True
+UG-UP-01,Parlaklığı biraz artır.,iot_hue_lightup,iot_hue_lightup,True
+UG-UP-02,Salonu biraz daha aydınlık yap.,iot_hue_lightup,iot_hue_lightup,True
+UG-UP-03,Lambanın parlaklığını arttır.,iot_hue_lightup,iot_hue_lightup,True
+UG-UP-04,"Net göremiyorum, parlaklığı arttır.",iot_hue_lightup,iot_hue_lightup,True
+UG-UP-05,Ders çalışacağım parlaklığı artır.,iot_hue_lightup,iot_hue_lightup,True
+UG-UP-06,Lambanın parlaklığını biraz arttır.,iot_hue_lightup,iot_hue_lightup,True
+UG-UP-07,Mutfak lambasının parlaklığını arttır.,iot_hue_lightup,iot_hue_lightup,True
+UG-UP-08,Yatak odası lambasının parlaklığını arttır.,iot_hue_lightup,iot_hue_lightup,True
+UG-UP-09,Salon lambasının parlaklığını arttır.,iot_hue_lightup,iot_hue_lightup,True
+UG-UP-10,Lambanın parlaklığını en yüksek seviyeye çıkar.,iot_hue_lightup,iot_hue_lightup,True

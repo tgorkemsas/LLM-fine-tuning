@@ -1,0 +1,5 @@
+﻿intent,precision,recall,f1_score,support
+iot_hue_lighton,0.9090909090909091,1.0,0.9523809523809523,10
+iot_hue_lightoff,1.0,1.0,1.0,10
+iot_hue_lightdim,0.9,0.9,0.9,10
+iot_hue_lightup,1.0,0.9,0.9473684210526315,10

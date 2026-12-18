@@ -1,0 +1,2 @@
+﻿example_id,utt,intent,predicted_intent,correct
+UG-DIM-05,Işıklar biraz daha loş olsun.,iot_hue_lightdim,iot_hue_lightup,False
